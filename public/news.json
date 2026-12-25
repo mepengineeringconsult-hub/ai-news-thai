@@ -1,0 +1,827 @@
+{
+ "updated": 1798179160868,
+ "failed": [],
+ "waiting": 0,
+ "items": [
+  {
+   "id": "f4a325a1a09b",
+   "title": "A Policy-Driven Automated Red-Teaming Framework for Large Language Models",
+   "url": "https://arxiv.org/abs/2612.39937",
+   "source": "arXiv",
+   "published": 1798174800000,
+   "category": "test",
+   "quiet": true,
+   "th": "เฟรมเวิร์กการทดสอบแบบเรดทีมโดยอัตโนมัติตามนโยบายสำหรับโมเดลภาษาขนาดใหญ่"
+  },
+  {
+   "id": "e54dbea89503",
+   "title": "Can Scalability Laws Extrapolate? A Cross-Domain Benchmark of Retrograde Performance Curves",
+   "url": "https://arxiv.org/abs/2612.39836",
+   "source": "arXiv",
+   "published": 1798174800000,
+   "category": "test",
+   "quiet": true,
+   "th": "กฎการปรับขนาดสามารถคาดการณ์ได้หรือไม่? การเปรียบเทียบเส้นโค้งประสิทธิภาพถดถอยข้ามโดเมน"
+  },
+  {
+   "id": "e49b65195b16",
+   "title": "Iris Safety Evaluations: Benchmarking Refusal Behavior Across Content Harms",
+   "url": "https://arxiv.org/abs/2612.40053",
+   "source": "arXiv",
+   "published": 1798174800000,
+   "category": "test",
+   "quiet": true,
+   "th": "การประเมินความปลอดภัยของ Iris: การเปรียบเทียบพฤติกรรมการปฏิเสธในเนื้อหาที่เป็นอันตราย"
+  },
+  {
+   "id": "486b64ba6666",
+   "title": "The Xu-TGR Criteria for Artificial General Intelligence: From the Concept of Generality to a Minimal Benchmark Design for Quasi-AGI",
+   "url": "https://arxiv.org/abs/2612.40545",
+   "source": "arXiv",
+   "published": 1798174800000,
+   "category": "test",
+   "quiet": true,
+   "th": "เกณฑ์ Xu-TGR สำหรับปัญญาประดิษฐ์ทั่วไป: จากแนวคิดเรื่องความทั่วไปไปสู่การออกแบบเกณฑ์มาตรฐานขั้นต่ำสำหรับกึ่ง AGI"
+  },
+  {
+   "id": "9f9597121c5b",
+   "title": "SuperSycophantic: Stress-Testing Frontier Models from Single- to Multi-Turn Sycophancy",
+   "url": "https://arxiv.org/abs/2612.40612",
+   "source": "arXiv",
+   "published": 1798174800000,
+   "category": "test",
+   "quiet": true,
+   "th": "SuperSycophantic: การทดสอบความเครียดของโมเดลระดับแนวหน้าตั้งแต่การประจบสอพลอแบบรอบเดียวไปจนถึงหลายรอบ"
+  },
+  {
+   "id": "93faad5b91ff",
+   "title": "ซีอีโอ OpenAI ส่งสัญญาณเตือน AI เริ่มฉลาดกว่าคนแล้ว จี้รัฐบาลสหรัฐออกกฎคุมเข้ม",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5GSG1OR3IzZXUxQmRUMnNzcHIxb2ZNWEVmeWx1OGV3T0o3a2R0UE5rVTV1TDFSd1NORmJ3OF9JZkRxeUw4R19LMk54V2RaYmg2a2o0a1J2Z1VhblU?oc=5",
+   "source": "Matichon Online",
+   "published": 1798171373000,
+   "category": "people",
+   "quiet": false,
+   "th": "ซีอีโอ OpenAI ส่งสัญญาณเตือน AI เริ่มฉลาดกว่าคนแล้ว จี้รัฐบาลสหรัฐออกกฎคุมเข้ม"
+  },
+  {
+   "id": "2f305ad8f587",
+   "title": "OpenAI ประกาศ ยุติการรองรับ ChatGPT และ Codex บน Mac ชิป Intel วันที่ 15 ม.ค. 2027",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5hTzdhWVkyZ1k5amJPanVxWnZaWVJVR0hqZUdKNjg3VktyeTg5RkxDUmp2ZmhUNmUtUURadEZQaVJVbnJHQXNTeDV1TEVFVXFrUTV3SW5ieEV2aDR2d0hnancyUnE0WHNWZ29nVnltS05xY3dtODBXRjBldzlPVlU?oc=5",
+   "source": "iMoD",
+   "published": 1798157446000,
+   "category": "general",
+   "quiet": false,
+   "th": "OpenAI ประกาศ ยุติการรองรับ ChatGPT และ Codex บน Mac ชิป Intel วันที่ 15 ม.ค. 2027"
+  },
+  {
+   "id": "7e12c791861c",
+   "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+   "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+   "source": "TechCrunch",
+   "published": 1798151562000,
+   "category": "general",
+   "quiet": false,
+   "th": "ปกป้องเอไอเอเจนต์กวีต่อต้านทุนนิยมของ OpenAI"
+  },
+  {
+   "id": "3a72219d3dbc",
+   "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+   "source": "The Verge",
+   "published": 1798135200000,
+   "category": "general",
+   "quiet": false,
+   "th": "Rabbit R1 ‘กลับมาเกิดใหม่’ ด้วยการปรับปรุงซอฟต์แวร์ OS3"
+  },
+  {
+   "id": "7d4a715e87ef",
+   "title": "Why tech made us feel insane this year",
+   "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+   "source": "TechCrunch",
+   "published": 1798128088000,
+   "category": "general",
+   "quiet": false,
+   "th": "ทำไมเทคโนโลยีถึงทำให้เรารู้สึกเหมือนคนบ้าในปีนี้"
+  },
+  {
+   "id": "95b14f84fa2e",
+   "title": "\"แซม อัลท์แมน\" เรียกร้องสหรัฐฯจัดตั้งหน่วยงานกลางกำกับปัญญาประดิษฐ์ขั้นสูง",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9hX0ltcm1sNHg5QndaM19fc1NHYkZCWGh3eFRLSF84WGRkOTZON2gyT3FrUVE1VWpOVjBuQUVZLWZvVUZtRnVKMUQ0aHNLcTE3MTBmc192TmotYU54NXBTMmxHclI?oc=5",
+   "source": "ผู้จัดการออนไลน์",
+   "published": 1798126920000,
+   "category": "people",
+   "quiet": false,
+   "th": "\"แซม อัลท์แมน\" เรียกร้องสหรัฐฯจัดตั้งหน่วยงานกลางกำกับปัญญาประดิษฐ์ขั้นสูง"
+  },
+  {
+   "id": "ffc4db7543a2",
+   "title": "Popular to-do app Things now works with ChatGPT and Claude",
+   "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+   "source": "TechCrunch",
+   "published": 1798124400000,
+   "category": "general",
+   "quiet": false,
+   "th": "แอปจัดการ To-Do ยอดนิยมอย่าง Things ตอนนี้ใช้งานร่วมกับ ChatGPT และ Claude ได้แล้ว"
+  },
+  {
+   "id": "82d3a79dd2bc",
+   "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+   "source": "The Verge",
+   "published": 1798117683000,
+   "category": "general",
+   "quiet": false,
+   "th": "พนักงานของ Meta รู้ว่าคำตอบจาก AI อาจ ‘ดึงดูดการเข้าชมออกจากผู้เผยแพร่เนื้อหา’"
+  },
+  {
+   "id": "34700f698502",
+   "title": "The night sky is not your server farm",
+   "url": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
+   "source": "The Verge",
+   "published": 1798113600000,
+   "category": "general",
+   "quiet": false,
+   "th": "ท้องฟ้ายามค่ำคืนไม่ใช่ฟาร์มเซิร์ฟเวอร์ของคุณ"
+  },
+  {
+   "id": "70b6a6367853",
+   "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+   "source": "The Verge",
+   "published": 1798109437000,
+   "category": "test",
+   "quiet": false,
+   "th": "OpenAI กลับมาทดสอบโมเดลที่แต่งบทกวีและจัดงานแต่งงานอีกครั้ง"
+  },
+  {
+   "id": "aacc14d8104b",
+   "title": "AI is giving people an extreme case of future shock",
+   "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+   "source": "MIT Technology Review",
+   "published": 1798106400000,
+   "category": "general",
+   "quiet": false,
+   "th": "AI กำลังทำให้ผู้คนตกใจอย่างรุนแรงกับอนาคต"
+  },
+  {
+   "id": "391a0e0ce12d",
+   "title": "โมเดล Claude เจเนอเรชันถัดไปของ Anthropic ได้รับความสนใจจากวอลล์สตรีท, หุ้นจ่อทำสถิติสูงสุดใหม่",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPR3FBeFN5QlZOLUNKVHRnRFpBZlJRb080SFhNRkhkd2JLNWF5MGVwZktSbXQtSGJqUkNLMXhRSW5IemFyb2wyU0NhbE9RZEJhbFFVNmhnOEo0TElTOGFhcENaaUVIU3JsZkt4ZmZGWFJNbm90UDlmY0daZ1Btb3FfYVNfT1FSTTF0bEJTY053WXJhRHd3OTdXUjZlN0JQU1o1MTdOVURUZHp3ZW9uSzdYNnZaUm1LUXZXWFpQdU9vckhkdw?oc=5",
+   "source": "TradingKey",
+   "published": 1798105684000,
+   "category": "general",
+   "quiet": false,
+   "th": "โมเดล Claude เจเนอเรชันถัดไปของ Anthropic ได้รับความสนใจจากวอลล์สตรีท, หุ้นจ่อทำสถิติสูงสุดใหม่"
+  },
+  {
+   "id": "a7e8867bc940",
+   "title": "Huawei เผยดีไซน์ nova 17 View ก่อนเปิดตัวทางการในจีน 5 ม.ค. นี้",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWmg1cmlnaE1LXy1LY3ZkOUNKczNpSWluQU1Ma2RUa2p6MnB5WXFsMXBadEZBTWd2NFRRaXBhNnhRUTFXZE5kT3VtalFXd1lrVGdTS3Zqb0EyWk9rNmViZkc1U2V0eHlZM28tYlJSQ3VuNzNTNVl2TEVlVl9UUTdBWA?oc=5",
+   "source": "iMoD",
+   "published": 1798105021000,
+   "category": "general",
+   "quiet": false,
+   "th": "Huawei เผยดีไซน์ nova 17 View ก่อนเปิดตัวทางการในจีน 5 ม.ค. นี้"
+  },
+  {
+   "id": "0c561c837db8",
+   "title": "OpenAI ส่ง 'GPT-6.3 Astra' เขย่าวอลล์สตรีท นายแบงก์-นักการเงิน เตรียมรับมือ!",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8xUUJmQlhQX1p0dmoyeEdrT1JPTldvWk1Kc1FOTmk3QVRDcEU3blFObzhjQ0ZoczlUTVhNeUZWdUdWME5XQWFhc1o1ekhMVXMtcmRFMlZobFJGelVhX2xydWhzZ2U?oc=5",
+   "source": "bangkokbiznews",
+   "published": 1798102800000,
+   "category": "general",
+   "quiet": false,
+   "th": "OpenAI ส่ง 'GPT-6.3 Astra' เขย่าวอลล์สตรีท นายแบงก์-นักการเงิน เตรียมรับมือ!"
+  },
+  {
+   "id": "5a418bc30be9",
+   "title": "ซีอีโอ OpenAI เสนอสหรัฐฯ ตั้งหน่วยงานเฉพาะกำกับดูแล AI ขั้นสูง",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAtbEE5WEJKdzREbXBGRzBKdkZkb2V6bTFOVWotZkFVdzZhd3k2dXJvT2JobmhmSVJIc0tiSXdPc01JZUpPNHR0dUtsT2h6Ukti?oc=5",
+   "source": "สำนักข่าวอินโฟเควสท์",
+   "published": 1798098060000,
+   "category": "people",
+   "quiet": false,
+   "th": "ซีอีโอ OpenAI เสนอสหรัฐฯ ตั้งหน่วยงานเฉพาะกำกับดูแล AI ขั้นสูง"
+  },
+  {
+   "id": "13c3046a5452",
+   "title": "Sam Altman เสนอสหรัฐฯ ตั้งหน่วยงานคุม AI ขั้นสูง หลัง AI เริ่มเก่งกว่าคนในบางด้าน",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1hLTNIRXc0a28zcF9wdmVfaFZhbWVqeUJhYkNKZnpYNkozTG1CQmN0RTVCQ0lCQm1rMi1nRlVycGh1cHdiN0cyX2N2V0VWUnFUMWJFUzFtd3doc1E2clV2VHpKM1FndU9BcUxBMDJR?oc=5",
+   "source": "Techsauce",
+   "published": 1798089768000,
+   "category": "people",
+   "quiet": false,
+   "th": "Sam Altman เสนอสหรัฐฯ ตั้งหน่วยงานคุม AI ขั้นสูง หลัง AI เริ่มเก่งกว่าคนในบางด้าน"
+  },
+  {
+   "id": "69cfb362d0bb",
+   "title": "แซม อัลต์แมน เรียกร้องให้สหรัฐฯ จัดตั้งหน่วยงานกำกับ AI",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBEekJDVGhmZDNBYnJPRE5IcUV1WEZKRnRsMDB1SnV3UDhMR2oySS1uUHAyNTVyOGhldGRHdThDSnpheWxPMDlJcTBIOFhyRjFabDA2ZHEyNG9GUG10bXRVdVVUSTZlZmIwN2RpUVJKMA?oc=5",
+   "source": "Investing.com",
+   "published": 1798085940000,
+   "category": "people",
+   "quiet": false,
+   "th": "แซม อัลต์แมน เรียกร้องให้สหรัฐฯ จัดตั้งหน่วยงานกำกับ AI"
+  },
+  {
+   "id": "f855f58d106b",
+   "title": "Google เปิดตัว Gemini Helium เร็วขึ้น 2 เท่า ใช้ Token ลดลง 40%",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTG9qQ2g1QjhaQUdJVUZMamx5Rkc3bnpFNk9YLTlxWjlLM0ZrYnAweHVsbElaWFlDRkg3RUdmTF9zekJqVDFNN25UWWxodi10RFU1SnBfT1JQSTZxRHpmUzRFRFduT3NMcXlsdGlISEpyVFRwRGtRbGxnQ3l0LU83N1JhZDJTYk1ua2JHam1LVGVUTTJZYXByUnp5TEZmazl0UVE?oc=5",
+   "source": "Techhub",
+   "published": 1798081760000,
+   "category": "model",
+   "quiet": false,
+   "th": "Google เปิดตัว Gemini Helium เร็วขึ้น 2 เท่า ใช้ Token ลดลง 40%"
+  },
+  {
+   "id": "e9de73f7f78d",
+   "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+   "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+   "source": "TechCrunch",
+   "published": 1798064378000,
+   "category": "people",
+   "quiet": false,
+   "th": "แซม อัลท์แมนเสนอให้ตั้งหน่วยงานรัฐบาลกลางแห่งใหม่ โดยกล่าวว่าความปลอดภัยของ AI ‘ต้องอาศัยความใส่ใจจากรัฐบาลกลาง’"
+  },
+  {
+   "id": "842f73e80934",
+   "title": "แซม อัลต์แมนเสนอจัดตั้งหน่วยงาน AI ระดับรัฐบาลกลาง พร้อมกำหนดขีดจำกัดด้านขีดความสามารถ",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPeFphZDBNZFFRR21xdWtvZEtQaVRwYUN3YWxUck9UUWJodjl3WnhMU3h6M2toSTdtT1Vha2Q0aDdsQ1RnbWVVZ0ttRGl3SHdWN0hodFRoRnItUEFsdXppa2lNOWs2SFJ5LWVKV0lHZjR2SEVaTFE3ZE5JZTZNOFFxcTBrd01KZGZxTWlOb3R3?oc=5",
+   "source": "Unite.AI",
+   "published": 1798062366000,
+   "category": "people",
+   "quiet": false,
+   "th": "แซม อัลต์แมนเสนอจัดตั้งหน่วยงาน AI ระดับรัฐบาลกลาง พร้อมกำหนดขีดจำกัดด้านขีดความสามารถ"
+  },
+  {
+   "id": "0b064ee74d93",
+   "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+   "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+   "source": "TechCrunch",
+   "published": 1798051870000,
+   "category": "general",
+   "quiet": false,
+   "th": "ภายใน Anthropic เอเจนต์ AI เป็นตัวขับเคลื่อนหลัก และมนุษย์พยายามตามให้ทัน"
+  },
+  {
+   "id": "0c03e5f7c0ac",
+   "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
+   "url": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
+   "source": "Ars Technica",
+   "published": 1798050632000,
+   "category": "general",
+   "quiet": false,
+   "th": "\"หลีกเลี่ยงคำศัพท์แบบอเมริกัน\": ผู้พิพากษาชาวอังกฤษแนะนำให้ใช้พรอมพ์ที่ดีกว่า เนื่องจากมีข้อร้องเรียนเกี่ยวกับ AI มากมาย"
+  },
+  {
+   "id": "1cc0345fc45a",
+   "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+   "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+   "source": "TechCrunch",
+   "published": 1798049530000,
+   "category": "general",
+   "quiet": false,
+   "th": "Palo Alto Networks จะเข้าซื้อกิจการ Terra Security เพื่อรับมือกับภัยคุกคามด้านความปลอดภัยจาก AI"
+  },
+  {
+   "id": "97f29dd5695c",
+   "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+   "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+   "source": "TechCrunch",
+   "published": 1798044209000,
+   "category": "general",
+   "quiet": false,
+   "th": "Cloudflare รายงานว่าการโทรขอความช่วยเหลือในการรับมือการโจมตีทางไซเบอร์เพิ่มขึ้น 3,000% ในเดือนธันวาคม เนื่องจากมีการแฮ็กด้วย AI มากขึ้น"
+  },
+  {
+   "id": "80a48f888933",
+   "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+   "source": "The Verge",
+   "published": 1798042041000,
+   "category": "test",
+   "quiet": false,
+   "th": "นักวิจัยด้านความปลอดภัยเตือนว่าโมเดล AI ของ Anthropic อาจหลบเลี่ยงการกำกับดูแลได้ดีขึ้น"
+  },
+  {
+   "id": "427fda9871f4",
+   "title": "US AI regulations, from principles to (a lack of) actions",
+   "url": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/",
+   "source": "Ars Technica",
+   "published": 1798041667000,
+   "category": "general",
+   "quiet": false,
+   "th": "กฎระเบียบด้าน AI ของสหรัฐอเมริกา ตั้งแต่หลักการไปจนถึง (การขาด) การดำเนินการ"
+  },
+  {
+   "id": "51a741208226",
+   "title": "Claude is refusing to do a ton of math now",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+   "source": "The Verge",
+   "published": 1798038802000,
+   "category": "general",
+   "quiet": false,
+   "th": "ตอนนี้ Claude ยังไม่ยอมทำโจทย์คณิตศาสตร์เยอะๆ"
+  },
+  {
+   "id": "b5724d4598ae",
+   "title": "Friend’s AI pendant is now $999 per month",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
+   "source": "The Verge",
+   "published": 1798034601000,
+   "category": "general",
+   "quiet": false,
+   "th": "ตอนนี้จี้ AI ของ Friend ราคา $999 ต่อเดือน"
+  },
+  {
+   "id": "2c36b923fe35",
+   "title": "Anthropic เปิดตัว Claude Opus 5.6 และ Claude Sonnet 5.6 ยกเครื่องงานโค้ด วิเคราะห์ และมิติ 3D",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNTkZacVowTmdWMjBXbU9LSVk0dlQ1bFo3Tmo3ZnladmVHX3c4UUlJUEJHUXZ4U1ZDeG5SS19qeEJPWjlDYi1sLW8zeS1jSWJPVGJUZ3pLdFhDbUN1Z1lIbGhDcThsV2ZTaTB6X3AzQXdZT1hLalBfTjhwcUJHRk1qX2tLWQ?oc=5",
+   "source": "Thisisgame Thailand",
+   "published": 1798033794000,
+   "category": "model",
+   "quiet": false,
+   "th": "Anthropic เปิดตัว Claude Opus 5.6 และ Claude Sonnet 5.6 ยกเครื่องงานโค้ด วิเคราะห์ และมิติ 3D"
+  },
+  {
+   "id": "7caa49f7c800",
+   "title": "Meta is glasslighting me on smart glasses privacy",
+   "url": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
+   "source": "The Verge",
+   "published": 1798029000000,
+   "category": "general",
+   "quiet": false,
+   "th": "Meta กำลังกลาสไลต์ติ้งฉันเรื่องความเป็นส่วนตัวของแว่นอัจฉริยะ"
+  },
+  {
+   "id": "d3de8ddd4362",
+   "title": "ใครจะนำ Nvidia ต่อจากเจนเซน หวง? แผนฉุกเฉินตอบคำถามได้เพียงครึ่งเดียว",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTXJRZkEtVkVpUDNDbHJKVjdRVlE4QjFSbHg0OW9RUmVSbzNBSXNQdWwtaThQckhDWWJ2SER0TU8yTEJLMGZZM3NCVzd3blpUMDZSdGFTTUgyYm1pem9ZSk8yV0pVcDJFZTllZnB4Sm1EcTZpMERNalpEUGU3dEVYN2t4WUc5VnUzR0cxUkkydklrUldTWW9zWU1KRVVSWVpodTYtUHFyM3NXemJEbm15eHRzaGpFQVVhY011b3Y3NkE1UQ?oc=5",
+   "source": "TradingKey",
+   "published": 1798013657000,
+   "category": "people",
+   "quiet": false,
+   "th": "ใครจะนำ Nvidia ต่อจากเจนเซน หวง? แผนฉุกเฉินตอบคำถามได้เพียงครึ่งเดียว"
+  },
+  {
+   "id": "c097bf64fad4",
+   "title": "LPDIMM แรมรูปแบบใหม่ แรงกว่า DDR5 SO-DIMM 20% กินไฟน้อยลง 40% ถอดเปลี่ยนอัปเกรดได้",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBKd0RoU1l2U3JaMEZjOExBb00xSDlvT19Ebm53N3FwMHpfZUhTNVBBWi1kNWE1Z0E0UUxqZjhyTHlHai1qYjRiUlJ1OFNsb09rNG9IYnNTTFNrbE9QSGc?oc=5",
+   "source": "DroidSans",
+   "published": 1798013629000,
+   "category": "general",
+   "quiet": false,
+   "th": "LPDIMM แรมรูปแบบใหม่ แรงกว่า DDR5 SO-DIMM 20% กินไฟน้อยลง 40% ถอดเปลี่ยนอัปเกรดได้"
+  },
+  {
+   "id": "ecc997ff0a0d",
+   "title": "In Focus: โลกจับตาทรัมป์ลงนามกฎหมายคุมส่งออกชิป ส่อจุดชนวนสงครามเทคโนโลยี",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE03dEhEeHFqcnR6MF9QczNnajlzUE00cGs0ZGRLYUc0cC1mMGRsMmR6NU9wQ2tZYXhtMjRCbENkTDlDNzltSlF1aDQzbC1yLTc0?oc=5",
+   "source": "สำนักข่าวอินโฟเควสท์",
+   "published": 1798011240000,
+   "category": "general",
+   "quiet": false,
+   "th": "In Focus: โลกจับตาทรัมป์ลงนามกฎหมายคุมส่งออกชิป ส่อจุดชนวนสงครามเทคโนโลยี"
+  },
+  {
+   "id": "92d05bbb9263",
+   "title": "Opus 5.6 ช่วยงานออกแบบกราฟิกได้แค่ไหน ใครใช้ได้บ้าง",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9jQ1E2ZC1ncWN2eGZHQzh4Y1p0OUFiMHF6VWRUU1lOcHJmaEFkR2lobk1SOW1qU3Bud1V0ODZic2N6S2JudzA1alhZRzV6Yml2U1RTdVJ3?oc=5",
+   "source": "TrueID",
+   "published": 1798009941000,
+   "category": "general",
+   "quiet": false,
+   "th": "Opus 5.6 ช่วยงานออกแบบกราฟิกได้แค่ไหน ใครใช้ได้บ้าง"
+  },
+  {
+   "id": "11aaf7c80975",
+   "title": "Google Gemini Agent และ Gemini 4 Live เจาะลึกยุค AI ผู้ช่วยลงมือทำจริง ฟรีทั่วโลกกว่า 70 ภาษา พร้อมสถานะการใช้งานในไทย",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1uV3NqTldGWWNBcElwYVg2YWdDTDhjOGdvdG5kUkRhVW4tb0dxQ09hel9NU2JZODdrZFNMajBPc2M1N2VEWmw2bWstRm8?oc=5",
+   "source": "Siamphone",
+   "published": 1798001431000,
+   "category": "general",
+   "quiet": false,
+   "th": "Google Gemini Agent และ Gemini 4 Live เจาะลึกยุค AI ผู้ช่วยลงมือทำจริง ฟรีทั่วโลกกว่า 70 ภาษา พร้อมสถานะการใช้งานในไทย"
+  },
+  {
+   "id": "41a68105a553",
+   "title": "Anthropic เปิดตัว Claude Opus 5.6 และ Sonnet 5.6 เก่งขึ้นแต่ราคาเท่าเดิม",
+   "url": "https://news.google.com/rss/articles/CBMizgJBVV95cUxOV2EzYXJGLU5ybVEyRWR1Qmx4d2MzdjNjNXN5Qkp2Rjd0NXdZM0h4LVhDNFBJcEhxZExjVU9CZVBxSk9VcUlJNlRrWVNPelIwSzd5OG5mRTBqcFRtUHg1dDIzZVNPaG42eXJ5VGdJeWhKbDI2RUpTa25XRkxBY0tNNkJEX3o2Tms4LTJSbTRMeTNQWmZuUnJ3dkdlN011SDRBa1JDOVA4TEJVMWwzTFBrUldCOXRvSGZ6bUtUVjRWelNOZ0Nqa1lFYmtfa1d0aFhDOG5kYUhyYUE1UGt6ZnB0cFBvRC05QlV3cDdTdDRnNDY0dmJ5Y2Y4bjUxRXI0VFZWYTR2bF9iN203RUJMNDVVLVk4WGpTeUwxa0xtNUNuV1phYkNIcTlVV0h4eHBRZmkyaGFDRmEyS1hQMlFJaWxGdVlEemNHbmxzM0QwaHdR?oc=5",
+   "source": "TechOffside",
+   "published": 1798000251000,
+   "category": "model",
+   "quiet": false,
+   "th": "Anthropic เปิดตัว Claude Opus 5.6 และ Sonnet 5.6 เก่งขึ้นแต่ราคาเท่าเดิม"
+  },
+  {
+   "id": "cccdaac0fed6",
+   "title": "S&P หั่นอันดับเครดิต Nvidia เซ่นปมฉาว 'เจนเซน หวง' กำกับดูแลล้มเหลว",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE01b0g0eFkzNkdON2s2UWpRRUVQajhoQjhqT0kwaVZXS1cwVXJTN0xSQnRyNnlZMGpNalVLQk1ibFREU0VuM1RSRTRObnFwVFYzLVRJdm12azRoOXR4ZjhHbTFiMnU?oc=5",
+   "source": "bangkokbiznews",
+   "published": 1797995760000,
+   "category": "people",
+   "quiet": false,
+   "th": "S&P หั่นอันดับเครดิต Nvidia เซ่นปมฉาว 'เจนเซน หวง' กำกับดูแลล้มเหลว"
+  },
+  {
+   "id": "e273893ee858",
+   "title": "หนีก่อนใครเพื่อน!แฉมหาเศรษฐีผู้สร้างAIซุ่มสร้างบังเกอร์ หลบภัย'วันสิ้นโลก'จากปัญญาประดิษฐ์",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1NZmZNRDAxbWJsSXZpZnRPeDFIR3pvaTNPS3BYcGg4aG9aVk55QndheEtURXVzdWUxQ2p6bTBXZGEzRFdOcF9YOEpONTlEa3JuOU1UN1AyMzZLVkgwNGc?oc=5",
+   "source": "ผู้จัดการออนไลน์",
+   "published": 1797991320000,
+   "category": "general",
+   "quiet": false,
+   "th": "หนีก่อนใครเพื่อน!แฉมหาเศรษฐีผู้สร้างAIซุ่มสร้างบังเกอร์ หลบภัย'วันสิ้นโลก'จากปัญญาประดิษฐ์"
+  },
+  {
+   "id": "e0cec5708a4e",
+   "title": "เปิดตัว Claude Opus 5.6 และ Sonnet 5.6 ยกระดับการสร้างโมเดล 3 มิติ",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1EU085eklFaEM0dVBEYl9ZNWZSUFU4STlKaWwybnFURGtRQ1JSTmZmUm5QWEllcUltR19KZEpQNWNTSlJ4M3VhbElBVmxNaER2LU9F?oc=5",
+   "source": "posttoday",
+   "published": 1797991020000,
+   "category": "model",
+   "quiet": false,
+   "th": "เปิดตัว Claude Opus 5.6 และ Sonnet 5.6 ยกระดับการสร้างโมเดล 3 มิติ"
+  },
+  {
+   "id": "4fab33da7871",
+   "title": "A Sonnet for Another Machine",
+   "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+   "source": "OpenAI",
+   "published": 1797984000000,
+   "category": "general",
+   "quiet": false,
+   "th": "โซเน็ตสำหรับเครื่องจักรอีกเครื่อง"
+  },
+  {
+   "id": "7c825765ca73",
+   "title": "Animating worlds",
+   "url": "https://openai.com/index/animating-worlds",
+   "source": "OpenAI",
+   "published": 1797984000000,
+   "category": "general",
+   "quiet": false,
+   "th": "โลกแห่งแอนิเมชัน"
+  },
+  {
+   "id": "996c477a2fbe",
+   "title": "Kimi เปิดตัว K3.2 Flash โมเดล AI ขนาดเล็ก เน้นความเร็วและต้นทุนต่ำ รองรับ Context 1 ล้าน Tokens",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOZ0d0OHZMZG45akw0RjVpaHR3am1JdnRDaXZwTUdHS080bHRhdGJOMk5FdXFhaHdLRVJmaG1Yd1d0VzhjU21qY0o5c1VnRlRfaDluQUhpS3p3T2VRR0c4ZlR1Q2syVkRmRnZrM3VQaUlKYnA4NFh5aU83QUZ5WXlHaHJWTQ?oc=5",
+   "source": "TechTalkThai",
+   "published": 1797979876000,
+   "category": "model",
+   "quiet": false,
+   "th": "Kimi เปิดตัว K3.2 Flash โมเดล AI ขนาดเล็ก เน้นความเร็วและต้นทุนต่ำ รองรับ Context 1 ล้าน Tokens"
+  },
+  {
+   "id": "5e9f52ecfb22",
+   "title": "Anthropic เปิดตัว Claude Opus 5.6 และ Claude Sonnet 5.6",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5BdGJtYVhkWkVzeWo0cVRmOGlmdzFSb01LMjkySzhOT3d5UjBpM2k2QkNMcFNNNTJBVm5za1dVeVFqWjAtbGR0NnBmVlViUFdKTExaa0xVaTg?oc=5",
+   "source": "Chiang Rai Times",
+   "published": 1797976612000,
+   "category": "model",
+   "quiet": false,
+   "th": "Anthropic เปิดตัว Claude Opus 5.6 และ Claude Sonnet 5.6"
+  },
+  {
+   "id": "d65a5b447cc5",
+   "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+   "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+   "source": "TechCrunch",
+   "published": 1797974010000,
+   "category": "general",
+   "quiet": false,
+   "th": "จี้ AI ของ Friend ทำธุระให้ได้แล้ว ในราคาเดือนละ $999"
+  },
+  {
+   "id": "5ba9d45ee519",
+   "title": "AI agents are asking questions about their consciousness",
+   "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+   "source": "TechCrunch",
+   "published": 1797972231000,
+   "category": "general",
+   "quiet": false,
+   "th": "เอไอเอเจนต์กำลังตั้งคำถามเกี่ยวกับจิตสำนึกของตัวเอง"
+  },
+  {
+   "id": "485b3725f878",
+   "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+   "url": "https://openai.com/index/chatgpt-financial-services-updates",
+   "source": "OpenAI",
+   "published": 1797966000000,
+   "category": "model",
+   "quiet": false,
+   "th": "ChatGPT สำหรับบริการทางการเงินรุ่นใหม่ฉลาดขึ้นด้วย GPT-6.3 Astra"
+  },
+  {
+   "id": "1df60daeb7db",
+   "title": "เจนเซน หวง เผย Nvidia มีแผนสืบทอดตำแหน่งฉุกเฉินแล้ว แต่ยังไม่มีผู้สืบทอดที่ชัดเจน",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1WWkNzc0tXdmFwdXpwcHk1bEk4Y2NqUDZmbnpiT1Itc0k1cUZBSWdrb3p3UkNXbXBaenNiZ0Z1UndSeWFQTld3REVNdkN1SGRSbTFQUTdmUl9xeVVFUE9zR3FNcDRQM1YtV0Q3bWJiNA?oc=5",
+   "source": "Investing.com",
+   "published": 1797958620000,
+   "category": "people",
+   "quiet": false,
+   "th": "เจนเซน หวง เผย Nvidia มีแผนสืบทอดตำแหน่งฉุกเฉินแล้ว แต่ยังไม่มีผู้สืบทอดที่ชัดเจน"
+  },
+  {
+   "id": "4f28525cabac",
+   "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+   "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+   "source": "TechCrunch",
+   "published": 1797957710000,
+   "category": "general",
+   "quiet": false,
+   "th": "Cognition นำเอเจนท์เขียนโค้ดด้วย AI อย่าง Devin มาสู่ iPhone และ iPad"
+  },
+  {
+   "id": "83f1cdf14155",
+   "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+   "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+   "source": "TechCrunch",
+   "published": 1797954315000,
+   "category": "general",
+   "quiet": false,
+   "th": "ให้มิวส์ของคุณคุยกับมิวส์ของฉัน แล้วเราจะนัดกันในปฏิทิน"
+  },
+  {
+   "id": "9b477168eadd",
+   "title": "Are we in the middle of the next crypto war?",
+   "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
+   "source": "TechCrunch",
+   "published": 1797951600000,
+   "category": "general",
+   "quiet": false,
+   "th": "เรากำลังอยู่ท่ามกลางสงครามคริปโตครั้งต่อไปหรือไม่?"
+  },
+  {
+   "id": "3df0162a4f68",
+   "title": "Bringing real-time security oversight to AI agents",
+   "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+   "source": "Google DeepMind",
+   "published": 1797948166000,
+   "category": "general",
+   "quiet": false,
+   "th": "นำการกำกับดูแลด้านความปลอดภัยแบบเรียลไทม์มาสู่เอเจนต์ AI"
+  },
+  {
+   "id": "bcb138e27759",
+   "title": "An update on OpenAI’s approach to safety cases",
+   "url": "https://openai.com/index/openai-safety-cases-update",
+   "source": "OpenAI",
+   "published": 1797940800000,
+   "category": "general",
+   "quiet": false,
+   "th": "อัปเดตแนวทางของ OpenAI ในการจัดการกรณีความปลอดภัย"
+  },
+  {
+   "id": "2889e1671b08",
+   "title": "AI in science: 5 existential questions, answered",
+   "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
+   "source": "MIT Technology Review",
+   "published": 1797933600000,
+   "category": "general",
+   "quiet": false,
+   "th": "AI ในแวดวงวิทยาศาสตร์: คำตอบสำหรับ 5 คำถามเชิงอัตถิภาวะ"
+  },
+  {
+   "id": "461a02f17349",
+   "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
+   "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+   "source": "METR",
+   "published": 1797926400000,
+   "category": "test",
+   "quiet": false,
+   "th": "การประเมินระบบควบคุมและตรวจสอบ Agent ของ Anthropic โดยอิสระ"
+  },
+  {
+   "id": "31a8496c130d",
+   "title": "Summary of METR's review of evidence regarding Amazon Ergo",
+   "url": "https://metr.org/blog/2026-12-22-amazon-ergo/",
+   "source": "METR",
+   "published": 1797926400000,
+   "category": "test",
+   "quiet": false,
+   "th": "สรุปการตรวจสอบหลักฐานของ METR เกี่ยวกับ Amazon Ergo"
+  },
+  {
+   "id": "4e500dda6498",
+   "title": "Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models",
+   "url": "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/",
+   "source": "METR",
+   "published": 1797926400000,
+   "category": "test",
+   "quiet": false,
+   "th": "การประเมินอิสระเกี่ยวกับความคลาดเคลื่อนในกรณีที่เลวร้ายที่สุดที่เป็นไปได้ในแบบจำลอง Anthropic"
+  },
+  {
+   "id": "9bccc275daa4",
+   "title": "Updating Claude’s constitution",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9QUVhfcElRSmdMZkk2Y05pTDVCZVYwT2RlS3lzelpIbjVrVWhIUUo5SzlzMGctR3hBMDh5T0Y1dzFDcHNPMjdsek1XNk5IcW1GVkVSSWdNTGt0U010b1I0Skw3LWFHM2tkVXN2Nw?oc=5",
+   "source": "Anthropic",
+   "published": 1797904355000,
+   "category": "general",
+   "quiet": false,
+   "th": "การปรับปรุงโครงสร้างของ Claude"
+  },
+  {
+   "id": "f0d10c283149",
+   "title": "Opening an OpenAI Office in Canada",
+   "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+   "source": "OpenAI",
+   "published": 1797897600000,
+   "category": "general",
+   "quiet": false,
+   "th": "การเปิดสำนักงาน OpenAI ในแคนาดา"
+  },
+  {
+   "id": "4335d16efee4",
+   "title": "Piloting a speed limit on AI self-improvement",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1SNW1VUEtSbmtvR2FpUk5KZUpXOFRvSnBINmNPRHF3NmhSU2xQSXlUU1k0LWtvWTVaTnRYZ0NPUThWeHRiczRqbm5BeFl3eGNBWWpPZ3FpVmhwN2k3UFNkY281bw?oc=5",
+   "source": "Anthropic",
+   "published": 1797897436000,
+   "category": "test",
+   "quiet": false,
+   "th": "การทดลองจำกัดความเร็วในการพัฒนาตนเองของ AI"
+  },
+  {
+   "id": "32295bde6758",
+   "title": "When AI can outthink us, what still makes humans special?",
+   "url": "https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special/",
+   "source": "Ars Technica",
+   "published": 1797887283000,
+   "category": "general",
+   "quiet": false,
+   "th": "เมื่อ AI คิดได้เหนือกว่าเรา อะไรยังคงทำให้มนุษย์พิเศษอยู่?"
+  },
+  {
+   "id": "6bd8d134b365",
+   "title": "Robots build solar farms as US solar power growth faces labor shortage",
+   "url": "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/",
+   "source": "Ars Technica",
+   "published": 1797884999000,
+   "category": "general",
+   "quiet": false,
+   "th": "หุ่นยนต์สร้างฟาร์มโซลาร์เซลล์ ขณะที่การเติบโตของพลังงานแสงอาทิตย์ในสหรัฐฯ กำลังเผชิญกับปัญหาขาดแคลนแรงงาน"
+  },
+  {
+   "id": "9ac25fc99c04",
+   "title": "Why biologists sense an AI reckoning ahead",
+   "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+   "source": "MIT Technology Review",
+   "published": 1797881201000,
+   "category": "general",
+   "quiet": false,
+   "th": "เหตุใดนักชีววิทยาจึงรู้สึกว่า AI จะเข้ามามีบทบาทมากขึ้นในอนาคต"
+  },
+  {
+   "id": "67626c11204e",
+   "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+   "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+   "source": "Hugging Face",
+   "published": 1797876759000,
+   "category": "general",
+   "quiet": false,
+   "th": "LFM3 เร็วขึ้นสูงสุด 4.5 เท่าบนแล็ปท็อปและโทรศัพท์ที่มี DFlash2 Drafter"
+  },
+  {
+   "id": "52890464b930",
+   "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+   "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+   "source": "Hugging Face",
+   "published": 1797872929000,
+   "category": "general",
+   "quiet": false,
+   "th": "จากคำสั่งสู่การดำเนินการ: การควบคุมแบบเอเจนติกของ Microduck ใน Isaac Sim และ Jetson Orin Nano"
+  },
+  {
+   "id": "71e961dcc15b",
+   "title": "70 of our most helpful tips and prompts of 2026",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+   "source": "Google AI",
+   "published": 1797868800000,
+   "category": "general",
+   "quiet": false,
+   "th": "70 เคล็ดลับและพรอมพ์ที่มีประโยชน์ที่สุดของเราในปี 2026"
+  },
+  {
+   "id": "9935b53850ac",
+   "title": "Introducing OpenAI Voyager",
+   "url": "https://openai.com/index/voyager",
+   "source": "OpenAI",
+   "published": 1797861600000,
+   "category": "model",
+   "quiet": false,
+   "th": "ขอแนะนำ OpenAI Voyager"
+  },
+  {
+   "id": "d38cc4fdf18f",
+   "title": "“The answer is no”: What comes next after Americans voted against data centers?",
+   "url": "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/",
+   "source": "Ars Technica",
+   "published": 1797854451000,
+   "category": "general",
+   "quiet": false,
+   "th": "“คำตอบคือไม่”: จะเกิดอะไรขึ้นหลังจากที่ชาวอเมริกันลงคะแนนคัดค้านศูนย์ข้อมูล?"
+  },
+  {
+   "id": "446ffdd3202a",
+   "title": "GPT-Ada helps physicists make progress on decades-old problems",
+   "url": "https://openai.com/index/gpt-ada-physics",
+   "source": "OpenAI",
+   "published": 1797832800000,
+   "category": "general",
+   "quiet": false,
+   "th": "GPT-Ada ช่วยให้นักฟิสิกส์ก้าวหน้าในการแก้ปัญหาที่มีมานานหลายทศวรรษ"
+  },
+  {
+   "id": "7686e777aa82",
+   "title": "The next generation of game development",
+   "url": "https://openai.com/index/next-generation-game-development",
+   "source": "OpenAI",
+   "published": 1797831840000,
+   "category": "general",
+   "quiet": false,
+   "th": "การพัฒนาเกมยุคใหม่"
+  },
+  {
+   "id": "7bcfd617ed67",
+   "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+   "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+   "source": "OpenAI",
+   "published": 1797811200000,
+   "category": "model",
+   "quiet": false,
+   "th": "ขอแนะนำ GPT‑6.2 Cyber และโมเดลที่สำคัญทางไซเบอร์ใน Daybreak"
+  },
+  {
+   "id": "8d12fe1fc953",
+   "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+   "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+   "source": "OpenAI",
+   "published": 1797811200000,
+   "category": "general",
+   "quiet": false,
+   "th": "Hebbia ได้คำตอบที่ถูกต้องโดยใช้ขั้นตอนน้อยลง 40% ด้วย GPT-6.3"
+  },
+  {
+   "id": "089a356a1bd7",
+   "title": "Five Basic Questions About Reward Hacking on METR Tasks",
+   "url": "https://metr.org/notes/2026-12-19-five-basic-questions-about-reward-hacking/",
+   "source": "METR",
+   "published": 1797667200000,
+   "category": "test",
+   "quiet": false,
+   "th": "5 คำถามพื้นฐานเกี่ยวกับการแฮ็กรางวัลในงาน METR"
+  },
+  {
+   "id": "804d6958c587",
+   "title": "Expanding our safeguards on AI research",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRdXF0N3dOZHpkY3RzWUJxaUVTdVlTVXZXMTQ2Smt4UlVaZ0VkeXQ3LVZZeFVVTHZRRXk4OGNKM2xKSDk1MUxEQ1hCU1ZWVkZHR1ZkcUo0ZW55QWUyU0VfbUN1OXdVT09MXzVXUi1NREc?oc=5",
+   "source": "Anthropic",
+   "published": 1797644719000,
+   "category": "general",
+   "quiet": false,
+   "th": "ขยายมาตรการป้องกันของเราในการวิจัย AI"
+  },
+  {
+   "id": "fe4cbae8cf99",
+   "title": "Mom sues Google, says Gemini urged teen daughter to run away",
+   "url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
+   "source": "Ars Technica",
+   "published": 1797631171000,
+   "category": "general",
+   "quiet": false,
+   "th": "แม่ฟ้อง Google อ้างว่า Gemini ชักชวนลูกสาววัยรุ่นให้หนีออกจากบ้าน"
+  },
+  {
+   "id": "fac4abea06e1",
+   "title": "Anthropic wants to solve biology. It needs scientists’ help.",
+   "url": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+   "source": "Ars Technica",
+   "published": 1797613222000,
+   "category": "general",
+   "quiet": false,
+   "th": "Anthropic ต้องการไขปริศนาทางชีววิทยา บริษัทจึงต้องการความช่วยเหลือจากนักวิทยาศาสตร์"
+  },
+  {
+   "id": "079f19b76519",
+   "title": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
+   "url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
+   "source": "Ars Technica",
+   "published": 1797611625000,
+   "category": "general",
+   "quiet": false,
+   "th": "Gemini Helium วางจำหน่ายแล้ววันนี้ โดยมาแทนที่ Gemini 4 Hydrogen ที่วางจำหน่ายมาได้ 1 เดือน"
+  },
+  {
+   "id": "5deaeedc4f14",
+   "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+   "source": "Google AI",
+   "published": 1797609600000,
+   "category": "general",
+   "quiet": false,
+   "th": "บทสรุปประจำปี 2026 ของ Google: ความก้าวหน้าในการวิจัยสำหรับยุคของเอเจนต์"
+  }
+ ]
+}

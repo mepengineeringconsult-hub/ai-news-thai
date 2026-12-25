@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; object-src 'none'; base-uri 'none'">
+<title>ข่าว AI</title>
+<meta name="description" content="ติดตามความเคลื่อนไหว AI ทั่วโลกเป็นภาษาไทย">
+<meta name="theme-color" content="#f4f6f5" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#101513" media="(prefers-color-scheme: dark)">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="ข่าว AI">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" href="icon-192.png">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<header class="top">
+  <div class="bar">
+    <div>
+      <h1>ข่าว AI</h1>
+      <p id="status" role="status">กำลังโหลดข่าว</p>
+    </div>
+    <div class="actions">
+      <button id="refresh" type="button">รีเฟรช</button>
+      <button id="open-settings" type="button">แจ้งเตือน</button>
+    </div>
+  </div>
+  <nav id="tabs" aria-label="หมวดข่าว"></nav>
+</header>
+<main id="list"></main>
+<dialog id="settings" aria-labelledby="settings-title">
+  <div class="sheet-head">
+    <h2 id="settings-title">การแจ้งเตือน</h2>
+    <button id="close-settings" type="button">ปิด</button>
+  </div>
+  <p id="push-info"></p>
+  <button id="enable-push" class="primary" type="button" hidden>เปิดการแจ้งเตือน</button>
+  <div id="code-box" hidden>
+    <label for="code">รหัสแจ้งเตือนของเครื่องนี้</label>
+    <textarea id="code" readonly rows="4"></textarea>
+    <button id="copy" class="primary" type="button">คัดลอกรหัส</button>
+    <p class="hint">นำรหัสไปวางใน GitHub ที่ช่องลับชื่อ PUSH_SUBSCRIPTION เพียงครั้งเดียว อย่าส่งรหัสนี้ให้ผู้อื่น</p>
+  </div>
+  <p class="hint">ระบบแจ้งเตือนเฉพาะโมเดลใหม่ บุคคลสำคัญ และการทดลอง ข่าวทั่วไปดูได้ในแอป ส่วนงานวิจัย arXiv อยู่ในหมวดทดลองและทดสอบ</p>
+  <p class="hint">หัวข้อข่าวแปลด้วยระบบอัตโนมัติ อาจคลาดเคลื่อนจากต้นฉบับ</p>
+</dialog>
+</body>
+</html>

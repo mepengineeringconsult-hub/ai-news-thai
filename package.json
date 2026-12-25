@@ -1,0 +1,16 @@
+{
+  "name": "ai-news-thai",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "fetch": "node scripts/fetch-news.mjs",
+    "notify": "node scripts/notify.mjs",
+    "keys": "node scripts/make-keys.mjs",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "fast-xml-parser": "^5.0.0",
+    "web-push": "^3.6.7"
+  }
+}

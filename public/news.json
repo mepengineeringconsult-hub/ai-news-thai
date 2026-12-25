@@ -1,10 +1,30 @@
 {
- "updated": 1798181894819,
+ "updated": 1798208032551,
  "failed": [
   "Import AI"
  ],
  "waiting": 0,
  "items": [
+  {
+   "id": "ffe6db58d84e",
+   "title": "Jensen Huang and the dark side of the founder myth",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+   "source": "The Verge",
+   "published": 1798200000000,
+   "category": "people",
+   "quiet": false,
+   "th": "เจนเซิน ฮวงและด้านมืดของตำนานผู้ก่อตั้ง"
+  },
+  {
+   "id": "a54abce08763",
+   "title": "สมรภูมิ AI ปี 69 เดือด เปิดตัวโมเดลใหม่ 443 รายการ จีน-สหรัฐฯ ชิงผู้นำ",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBxSnVSdDllMGc5MUFwNjVvMWV4UnJYQXVTZGRmZDFhQzFwVlpLVi1fQ2ZZYTJ5RXFULVlxcndETEs0d1pfdmYzTnRjTWJzd2poU2VkWUE5M2VSQkVkd1E?oc=5",
+   "source": "thansettakij",
+   "published": 1798189740000,
+   "category": "model",
+   "quiet": false,
+   "th": "สมรภูมิ AI ปี 69 เดือด เปิดตัวโมเดลใหม่ 443 รายการ จีน-สหรัฐฯ ชิงผู้นำ"
+  },
   {
    "id": "f4a325a1a09b",
    "title": "A Policy-Driven Automated Red-Teaming Framework for Large Language Models",

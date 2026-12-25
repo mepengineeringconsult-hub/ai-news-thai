@@ -1,6 +1,8 @@
 {
- "updated": 1798179160868,
- "failed": [],
+ "updated": 1798180090124,
+ "failed": [
+  "Import AI"
+ ],
  "waiting": 0,
  "items": [
   {
@@ -202,6 +204,16 @@
    "category": "people",
    "quiet": false,
    "th": "ซีอีโอ OpenAI เสนอสหรัฐฯ ตั้งหน่วยงานเฉพาะกำกับดูแล AI ขั้นสูง"
+  },
+  {
+   "id": "58979e811830",
+   "title": "“เอลิซาเบธ วอร์เรน” เล็งสอบหนี้เบื้องหลัง AI บูม หวั่นลามเสถียรภาพการเงินสหรัฐ",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE12N3NQcmlXbVlfUDFnWENTNk5vUU1mSGNTN0pxWklsdFRVdDVJQjJ0Wlp4ZlhwSUZxOUd1UzFXUmpOQWJnUWJBSzFnMEdDZmtMaFotOW5R?oc=5",
+   "source": "LINE TODAY",
+   "published": 1798090952000,
+   "category": "general",
+   "quiet": false,
+   "th": "“เอลิซาเบธ วอร์เรน” เล็งสอบหนี้เบื้องหลัง AI บูม หวั่นลามเสถียรภาพการเงินสหรัฐ"
   },
   {
    "id": "13c3046a5452",

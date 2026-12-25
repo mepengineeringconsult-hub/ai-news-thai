@@ -1,10 +1,20 @@
 {
- "updated": 1798229014060,
+ "updated": 1798242694022,
  "failed": [
   "Import AI"
  ],
  "waiting": 0,
  "items": [
+  {
+   "id": "fb66b7d2b18a",
+   "title": "2026 was the year AI pace-quitting became a thing",
+   "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+   "source": "TechCrunch",
+   "published": 1798241129000,
+   "category": "general",
+   "quiet": false,
+   "th": "ปี 2026 เป็นปีที่การหยุดพักจาก AI กลายเป็นเรื่องปกติ"
+  },
   {
    "id": "ffe6db58d84e",
    "title": "Jensen Huang and the dark side of the founder myth",

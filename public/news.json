@@ -1,10 +1,20 @@
 {
- "updated": 1798306592972,
+ "updated": 1798319028818,
  "failed": [
   "Import AI"
  ],
  "waiting": 0,
  "items": [
+  {
+   "id": "4323d7f063e5",
+   "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+   "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+   "source": "TechCrunch",
+   "published": 1798309512000,
+   "category": "test",
+   "quiet": false,
+   "th": "งานวิจัยพบว่าแชทบอท AI ไม่ให้คำแนะนำทางการแพทย์ที่ปลอดภัยเมื่อผู้ใช้โต้แย้ง"
+  },
   {
    "id": "452f15092e37",
    "title": "OpenAI สั่งระงับ AI ทดลอง 17 ตัว หลังแต่งเพลงจีบกัน-จัดงานแต่ง",

@@ -1,10 +1,20 @@
 {
- "updated": 1798263309378,
+ "updated": 1798286022863,
  "failed": [
   "Import AI"
  ],
  "waiting": 0,
  "items": [
+  {
+   "id": "452f15092e37",
+   "title": "OpenAI สั่งระงับ AI ทดลอง 17 ตัว หลังแต่งเพลงจีบกัน-จัดงานแต่ง",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9jQ1VjTXBTV0xGLVY4UHFxQTNGZ3dfOEkyYUVFSnl5VGRMWTI1WVJVUlJaMkU3dThBMTZRbFRVc0dZM19yampVMWNpVWRmY0c3SzlzNlFQb20tTVVnbmZBMHhiNFRNVWtOQ0tB?oc=5",
+   "source": "springnews",
+   "published": 1798264020000,
+   "category": "test",
+   "quiet": false,
+   "th": "OpenAI สั่งระงับ AI ทดลอง 17 ตัว หลังแต่งเพลงจีบกัน-จัดงานแต่ง"
+  },
   {
    "id": "fb66b7d2b18a",
    "title": "2026 was the year AI pace-quitting became a thing",

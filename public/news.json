@@ -1,10 +1,30 @@
 {
- "updated": 1798379518469,
+ "updated": 1798397229393,
  "failed": [
   "Import AI"
  ],
  "waiting": 0,
  "items": [
+  {
+   "id": "feac6f0f4d6c",
+   "title": "Asia-Pacific ends 2026 on high cyber alert",
+   "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+   "source": "TechCrunch",
+   "published": 1798390800000,
+   "category": "general",
+   "quiet": false,
+   "th": "ภูมิภาคเอเชีย-แปซิฟิกปิดท้ายปี 2026 ด้วยการเฝ้าระวังภัยไซเบอร์ระดับสูง"
+  },
+  {
+   "id": "a696edd28276",
+   "title": "Dedicated cryptanalysis safeguards for Gemini",
+   "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+   "source": "Google DeepMind",
+   "published": 1798383031000,
+   "category": "general",
+   "quiet": false,
+   "th": "มาตรการป้องกันการวิเคราะห์รหัสเฉพาะสำหรับ Gemini"
+  },
   {
    "id": "3f9f3d191305",
    "title": "เจ้าของ Alipay เปิดตัว AI ใหม่ ห้าม Anthropic ใช้ คาดเอาคืนที่จำกัดจีนใช้ Claude",

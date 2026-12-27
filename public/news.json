@@ -1,10 +1,30 @@
 {
- "updated": 1798331659959,
+ "updated": 1798352687728,
  "failed": [
   "Import AI"
  ],
  "waiting": 0,
  "items": [
+  {
+   "id": "3f9f3d191305",
+   "title": "เจ้าของ Alipay เปิดตัว AI ใหม่ ห้าม Anthropic ใช้ คาดเอาคืนที่จำกัดจีนใช้ Claude",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZ1ZuOS04WndGY2pHcWlKbThDTXFhY2paSVlTZWZWQllpZHBZLWdDNGdZY2hVbjEzYzZhNEYyZy1jZTl4cEJHUzdfdkJpdnByNWxYd2s3bVltUHN5MUdLa0VkdElHYUswd0pfUV85YjVPLTVPbi16MzRhZlNPNEYzalFR?oc=5",
+   "source": "Siam Blockchain",
+   "published": 1798343279000,
+   "category": "model",
+   "quiet": false,
+   "th": "เจ้าของ Alipay เปิดตัว AI ใหม่ ห้าม Anthropic ใช้ คาดเอาคืนที่จำกัดจีนใช้ Claude"
+  },
+  {
+   "id": "f443a0ddca9e",
+   "title": "DeepSeek-V4.1-Flash-1214 เด่นเขียนโค้ดและ Agentic ใกล้ AI เรือธง",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5rTzE4eV80cDZyRmdZU01OOHRpY1lWSmMyN2Z4STVLVmpGaDRLNGZ5TjFIdkpSc2NYTmlBX0d2YlZNMHRiLU40bDcwTGNSVVlxenU0?oc=5",
+   "source": "posttoday",
+   "published": 1798336920000,
+   "category": "general",
+   "quiet": false,
+   "th": "DeepSeek-V4.1-Flash-1214 เด่นเขียนโค้ดและ Agentic ใกล้ AI เรือธง"
+  },
   {
    "id": "0f9f14b037ed",
    "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",

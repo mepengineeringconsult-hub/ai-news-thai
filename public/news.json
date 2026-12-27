@@ -1,9 +1,7 @@
 {
- "updated": 1798397229393,
- "failed": [
-  "Import AI"
- ],
- "waiting": 0,
+ "updated": 1798411782842,
+ "failed": [],
+ "waiting": 2,
  "items": [
   {
    "id": "feac6f0f4d6c",
@@ -64,6 +62,16 @@
    "category": "test",
    "quiet": false,
    "th": "งานวิจัยพบว่าแชทบอท AI ไม่ให้คำแนะนำทางการแพทย์ที่ปลอดภัยเมื่อผู้ใช้โต้แย้ง"
+  },
+  {
+   "id": "1634ce765dc8",
+   "title": "Elon Musk พลิกแผนเปลี่ยน Grok 4.8 มาใช้โมเดลแบบ Looped ขนาด 1.8T",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9GYWMzalNaMl9XdEs2ZFROd3YwcHdpZHE5SkpiZUR5VW9uOHhCcjE2SEhDMzk0NjNuT0lvMF9HMlRiaHlYbTlMRm5qZzhqUVptV1VyejZwWVJNdHVXSTVvRExvYWlxZkN3TVhnam1OY3dWUzdOOFd3UVd0N2Y?oc=5",
+   "source": "Thisisgame Thailand",
+   "published": 1798268400000,
+   "category": "people",
+   "quiet": false,
+   "th": "Elon Musk พลิกแผนเปลี่ยน Grok 4.8 มาใช้โมเดลแบบ Looped ขนาด 1.8T"
   },
   {
    "id": "452f15092e37",

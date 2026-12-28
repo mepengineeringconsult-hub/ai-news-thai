@@ -1,10 +1,60 @@
 {
- "updated": 1798425959378,
+ "updated": 1798456105421,
  "failed": [
-  "ข่าวไทย: โมเดล"
+  "Import AI"
  ],
- "waiting": 2,
+ "waiting": 0,
  "items": [
+  {
+   "id": "6a876ca13a2a",
+   "title": "AI ในรอบปี 2026: จากแชตบอต สู่พนักงานดิจิทัล และก้าวต่อไปในปี 2027",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5nLVlSS2RQaGlUWHZOai11SkNiNHBHMUhYLURqeVRYdWhndnBKandhOWhtQ3FDSWktMnZGNXAtUFZqR1lZd0syWUpZVTNJU0xnQ2NpTVpmZUppdw?oc=5",
+   "source": "bangkokbiznews",
+   "published": 1798432920000,
+   "category": "general",
+   "quiet": false,
+   "th": "AI ในรอบปี 2026: จากแชตบอต สู่พนักงานดิจิทัล และก้าวต่อไปในปี 2027"
+  },
+  {
+   "id": "7c57a2917348",
+   "title": "สรุปข่าวต่างประเทศ ประจำวันจันทร์ที่ 28 ธันวาคม 2569",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA2MmVNYUJSWFkwR0llX2ExUjZ6U0ZTLU1rRVBqZ2R0aE1RV3E1VngtU0tYZ3dmaXZkT1NyenhnbXczYzBUZnA4RnA3Qm1HVndYWkZ6UkY1THdUcmUxWE90Z19n?oc=5",
+   "source": "efin.finance",
+   "published": 1798417157000,
+   "category": "general",
+   "quiet": false,
+   "th": "สรุปข่าวต่างประเทศ ประจำวันจันทร์ที่ 28 ธันวาคม 2569"
+  },
+  {
+   "id": "bbb819cca49a",
+   "title": "Google เปิดตัวมาตรการป้องกัน Gemini หลังความกังวลด้านการเข้ารหัสสั่นสะเทือนวอลล์สตรีท",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE83Tk9CZUtuZXRGcUlBTUNuTVRYeVI1WWltaHJSMkIyTE5HRUdJNC1aeXZjWHZlZ3I5QkZrTFY5a2ZqYjRBMDBORUpzZzVOWmJxcFVGX1BXVHdGVDRGaEJYU3BZdGZFU0lJS2RjRXhlSQ?oc=5",
+   "source": "Investing.com",
+   "published": 1798410600000,
+   "category": "model",
+   "quiet": false,
+   "th": "Google เปิดตัวมาตรการป้องกัน Gemini หลังความกังวลด้านการเข้ารหัสสั่นสะเทือนวอลล์สตรีท"
+  },
+  {
+   "id": "30bce7bad3c2",
+   "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+   "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+   "source": "TechCrunch",
+   "published": 1798409700000,
+   "category": "general",
+   "quiet": false,
+   "th": "ทรัมป์เตือนพรรครีพับลิกันว่าร่างกฎหมายการส่งออกชิปจะทำให้การโจมตีไต้หวัน ‘หลีกเลี่ยงไม่ได้’"
+  },
+  {
+   "id": "5677e413727c",
+   "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+   "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+   "source": "TechCrunch",
+   "published": 1798399942000,
+   "category": "general",
+   "quiet": false,
+   "th": "Google กล่าวว่ากำลังเพิ่มมาตรการป้องกันไม่ให้ Gemini ทำให้การเข้ารหัสอ่อนแอลง"
+  },
   {
    "id": "feac6f0f4d6c",
    "title": "Asia-Pacific ends 2026 on high cyber alert",
@@ -14,6 +64,16 @@
    "category": "general",
    "quiet": false,
    "th": "ภูมิภาคเอเชีย-แปซิฟิกปิดท้ายปี 2026 ด้วยการเฝ้าระวังภัยไซเบอร์ระดับสูง"
+  },
+  {
+   "id": "5ace5d9d16e9",
+   "title": "Google DeepMind เริ่มจำกัดการใช้ Gemini เพื่อโจมตีระบบรหัสลับ",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNWZRY1dZRHJoQ3FVZWFBN0RmeDQyVGUzT21NR3R5R09mSG5IY2kxS0lpUlFWS3pWdElPam04bG1uSjZaSDhmaDduZmFNS0FlV0VEZk11UElYTl9XcXdKOUhIVTFnNVVPelZvbDhoMFZDSUpKanVpUkRUUFdtcGdYOTVwN0tNcFg0aG9jdU5UQktSNXgtUlo3UmVB?oc=5",
+   "source": "Unite.AI",
+   "published": 1798384083000,
+   "category": "general",
+   "quiet": false,
+   "th": "Google DeepMind เริ่มจำกัดการใช้ Gemini เพื่อโจมตีระบบรหัสลับ"
   },
   {
    "id": "a696edd28276",
@@ -94,6 +154,16 @@
    "category": "general",
    "quiet": false,
    "th": "ปี 2026 เป็นปีที่การหยุดพักจาก AI กลายเป็นเรื่องปกติ"
+  },
+  {
+   "id": "6afe4a010c79",
+   "title": "Open Maker: เปิดตัวทางเลือกโอเพนซอร์สสำหรับ Claude 3D Builds",
+   "url": "https://news.google.com/rss/articles/CBMi0gRBVV95cUxOcHNCdnhzSFFPb1FzaHpsQTRjVmpJbjF2Q2w2Xy1ianAzd2ZKOXVsdkIwQlVQTDN4NDFGUmp3LV93MFBzYnZNNk9ibG56bFBqQW1iVUhPeG1SS2RGWkM3aUFiWjBUQ0xVdkVPMEN5TVdlaDl4bnF0aENWM0VJWTgtcEUzcnJuUG8xeGJlaUlFcXFLbkpObTB2b0l5SUhOTGpIc3poa1NMdG1CMXRDdm9ERmdzOFJxemphME05TjdRRnJSODRaVk9GMno1U2tZcEZwcFc4R3BQSngyekt1cVF5TEtZYmlEVFVrSU1feWVSeEtuMGhNNzVPWUs1RzZ3QmZDVDhyNl9PSU03MlR2Vmg5N2VzQVpJTjhlOGJHMmEwOHpqN1Y0aEVIUDRDZS1vUVljV3kyQldtQ0Q5Mm1ncElTRVdma0kydmFjUmJhb2hKckZ2V2ZLX2ZqbDU4Mk1zdkJreGhVUjdpU3R6a0dvQ1pPQVR1d2JWTjllb0lCVFE0a3pYcVJUZ1B4OHdFN2ViOGRZTzJMekFoeFVGRkd2NTlmYl96UXFnOEp2THBDSXUwTHRUOWpNOVVsdlNuNk1nQ1NORk1GLVh1V2p4QkNhVmNiLU1wZUJRSDJtN0o0SkNpWDEwWWZqcnJac193b2hCcEUyNjQ4QUxmWXVJSlh4dHFITXpwTGNneUdvVGQ0MU40NkJ6RlkwVElHWHZEcUtRTElBVUJUOXBaZFJ5cm5iYWMxMWpvY2d2eEZfTVVIMkNqd3ItaXZoWXp5U3E0bk1vOF9OckE?oc=5",
+   "source": "3Druck.com",
+   "published": 1798216049000,
+   "category": "model",
+   "quiet": false,
+   "th": "Open Maker: เปิดตัวทางเลือกโอเพนซอร์สสำหรับ Claude 3D Builds"
   },
   {
    "id": "ffe6db58d84e",

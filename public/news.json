@@ -1,6 +1,8 @@
 {
- "updated": 1798411782842,
- "failed": [],
+ "updated": 1798425959378,
+ "failed": [
+  "ข่าวไทย: โมเดล"
+ ],
  "waiting": 2,
  "items": [
   {
@@ -124,6 +126,16 @@
    "th": "จากชิป AI สู่กำแพงภาษี สรุปวลีเด็ดของคนดังที่ทำให้โลกสะเทือน 2026"
   },
   {
+   "id": "aed2157b56b7",
+   "title": "นักศึกษา ป.เอก ใช้ Claude หาดาวเคราะห์ดวงใหม่แบบขำ ๆ ดันเจอวัตถุ 2010 WD81 จนกลายเป็นงานที่ต้องทำเพิ่ม",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBjS2FGdVdLTXJlaXBnM2UzQzQ3NUxYOWdxNkRtX1Qxa2ktZ2YwTlZJUFFSU1JBbU9GNTIzMjIxb1JZTTNiSHdJTTFCZUJhdFZ6UTRBc0U2XzBzMXZ5LXZBVElGUTJwVGJaaEJfc0E5dS1xOHRIQXVwUA?oc=5",
+   "source": "Techsauce",
+   "published": 1798176139000,
+   "category": "general",
+   "quiet": false,
+   "th": "นักศึกษา ป.เอก ใช้ Claude หาดาวเคราะห์ดวงใหม่แบบขำ ๆ ดันเจอวัตถุ 2010 WD81 จนกลายเป็นงานที่ต้องทำเพิ่ม"
+  },
+  {
    "id": "f4a325a1a09b",
    "title": "A Policy-Driven Automated Red-Teaming Framework for Large Language Models",
    "url": "https://arxiv.org/abs/2612.39937",
@@ -182,6 +194,16 @@
    "category": "people",
    "quiet": false,
    "th": "ซีอีโอ OpenAI ส่งสัญญาณเตือน AI เริ่มฉลาดกว่าคนแล้ว จี้รัฐบาลสหรัฐออกกฎคุมเข้ม"
+  },
+  {
+   "id": "21d1f858498f",
+   "title": "ศึกเทคโนโลยีระอุ! “ทรัมป์” จ่อเซ็นกฎหมายสกัดชิป AI จีน-EU ส่งสัญญาณตอบโต้ | การเงินธนาคาร",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBabWZDVTA2YzZhSjRkVDlhQnFKcFB6TG5sZmRMZjBHVTc1OFlLbkRfM3VzOXZVMzVHQjZMTGpGWjk5SXFDOUFKWFJHb0dwckVoWXFnNi1B?oc=5",
+   "source": "LINE TODAY",
+   "published": 1798170784000,
+   "category": "general",
+   "quiet": false,
+   "th": "ศึกเทคโนโลยีระอุ! “ทรัมป์” จ่อเซ็นกฎหมายสกัดชิป AI จีน-EU ส่งสัญญาณตอบโต้ | การเงินธนาคาร"
   },
   {
    "id": "2f305ad8f587",

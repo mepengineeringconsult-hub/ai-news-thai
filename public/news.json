@@ -1,10 +1,100 @@
 {
- "updated": 1798456105421,
+ "updated": 1798494009419,
  "failed": [
   "Import AI"
  ],
  "waiting": 0,
  "items": [
+  {
+   "id": "018aafb49a16",
+   "title": "Can a word-guessing game keep AI under control?",
+   "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+   "source": "TechCrunch",
+   "published": 1798493220000,
+   "category": "general",
+   "quiet": false,
+   "th": "เกมทายคำศัพท์จะควบคุม AI ได้หรือไม่?"
+  },
+  {
+   "id": "54e26f838491",
+   "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+   "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+   "source": "TechCrunch",
+   "published": 1798489981000,
+   "category": "general",
+   "quiet": false,
+   "th": "เมื่อ OpenAI เปิดตัวโรดแมปของคุณ: 5 บทเรียนสำหรับผู้ก่อตั้ง AI ในปี 2027"
+  },
+  {
+   "id": "bb655b0433d7",
+   "title": "6 ways to stick to your 2027 resolutions with Search",
+   "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+   "source": "Google AI",
+   "published": 1798473600000,
+   "category": "general",
+   "quiet": false,
+   "th": "6 วิธีที่จะช่วยให้คุณทำตามปณิธานปี 2027 ได้สำเร็จด้วยการค้นหา"
+  },
+  {
+   "id": "cff45173d541",
+   "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+   "source": "The Verge",
+   "published": 1798470790000,
+   "category": "general",
+   "quiet": false,
+   "th": "ทรัมป์ปฏิเสธที่จะลงนามในร่างกฎหมายควบคุมการส่งออก AI ที่เข้มงวดยิ่งขึ้น แต่จะปล่อยให้ร่างกฎหมายดังกล่าวมีผลบังคับใช้"
+  },
+  {
+   "id": "0dedfcf6a7e4",
+   "title": "2026 was the year that AI changed security forever",
+   "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+   "source": "Ars Technica",
+   "published": 1798462838000,
+   "category": "general",
+   "quiet": false,
+   "th": "ปี 2026 เป็นปีที่ AI เปลี่ยนโฉมความปลอดภัยไปตลอดกาล"
+  },
+  {
+   "id": "5a5a3ce35c17",
+   "title": "I’m ready to hand my inbox over to AI",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+   "source": "The Verge",
+   "published": 1798462800000,
+   "category": "general",
+   "quiet": false,
+   "th": "ฉันพร้อมที่จะมอบกล่องข้อความให้ AI จัดการ"
+  },
+  {
+   "id": "9cddf240f699",
+   "title": "The year AI broke our faith in the written world",
+   "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+   "source": "The Verge",
+   "published": 1798461000000,
+   "category": "general",
+   "quiet": false,
+   "th": "ปีที่ AI ทำลายความเชื่อมั่นของเราในโลกแห่งตัวอักษร"
+  },
+  {
+   "id": "7998aa475750",
+   "title": "The AI race to where?",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+   "source": "The Verge",
+   "published": 1798459200000,
+   "category": "general",
+   "quiet": false,
+   "th": "การแข่งขันด้าน AI เพื่ออะไร?"
+  },
+  {
+   "id": "bf94d558c787",
+   "title": "“อย่าเชื่อ AI ทุกอย่าง” ผลการศึกษาค้นพบ AI ไม่ให้คำแนะนำทางการแพทย์ หากผู้ใช้งานแย้งกลับ",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAzS095Q1FyUkFONVBvRzd6LXNLNXBoSS1Dek5yV0MzTWRBc2VuSkc2WGEtYndiUWctNV90bzF5VDBKOHlLaWlSU1pNcThQZHViSG1GMkxR?oc=5",
+   "source": "TrueID",
+   "published": 1798447320000,
+   "category": "general",
+   "quiet": false,
+   "th": "“อย่าเชื่อ AI ทุกอย่าง” ผลการศึกษาค้นพบ AI ไม่ให้คำแนะนำทางการแพทย์ หากผู้ใช้งานแย้งกลับ"
+  },
   {
    "id": "6a876ca13a2a",
    "title": "AI ในรอบปี 2026: จากแชตบอต สู่พนักงานดิจิทัล และก้าวต่อไปในปี 2027",
@@ -144,6 +234,16 @@
    "category": "test",
    "quiet": false,
    "th": "OpenAI สั่งระงับ AI ทดลอง 17 ตัว หลังแต่งเพลงจีบกัน-จัดงานแต่ง"
+  },
+  {
+   "id": "c14f7734f573",
+   "title": "ฟิวชั่น โซลูชั่น คว้า Microsoft Partner of the Year 2 ปีซ้อน ชู Business Outcome เป็นหัวใจสำคัญ ผลักดันองค์กรไทยใช้ AI และ Cloud อย่างเต็มศักยภาพ [Guest Post]",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNUdfSEVYVzQzbkRSbnp5UkNvVk5yMVFsWDlRU1BqY3NPcXdRLUsyejhCeVpsaXNWNk9ad0tzV2treHlUWm9lSkV5RmFtRXpVOGZ4U0FuNTR5anVacVlmdmVRZ2xxRjRHcEJWSXJvRF9ETlktRGNyM05fVEpOb3haTWx3d0ZaNXZkV1hPNGRIbmc5WHNDbFRyYjdSYk9DRkQ5elhKSE5B?oc=5",
+   "source": "TechTalkThai",
+   "published": 1798258421000,
+   "category": "general",
+   "quiet": false,
+   "th": "ฟิวชั่น โซลูชั่น คว้า Microsoft Partner of the Year 2 ปีซ้อน ชู Business Outcome เป็นหัวใจสำคัญ ผลักดันองค์กรไทยใช้ AI และ Cloud อย่างเต็มศักยภาพ [Guest Post]"
   },
   {
    "id": "fb66b7d2b18a",

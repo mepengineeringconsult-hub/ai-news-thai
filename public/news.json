@@ -1,10 +1,110 @@
 {
- "updated": 1798549101875,
+ "updated": 1798576924366,
  "failed": [
   "Import AI"
  ],
  "waiting": 0,
  "items": [
+  {
+   "id": "9b260ae5c0d8",
+   "title": "เผยโดนโจมตีไซเบอร์ช่วงคริสต์มาส แฮกเกอร์เจาะระบบทดสอบบนคลาวด์ ขโมยโค้ดโมเดล AI Gemini 4 Hydrogen และ Gemini 4 Carbon",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5pYUhpNGtLWlIyZFc2QnVyNlItNjVmTU9uQVQ2OHZNUUVBYjFHVjNUbzdLSGl0SGhOQUpjZ2FjS3lfTFVqNGdRdXpndVF3YWoxYTEtX1lFNUN2Ym9NR3ZPXzdFNzF3b1FNcENqS2Vn?oc=5",
+   "source": "Head Topics",
+   "published": 1798564500000,
+   "category": "test",
+   "quiet": false,
+   "th": "เผยโดนโจมตีไซเบอร์ช่วงคริสต์มาส แฮกเกอร์เจาะระบบทดสอบบนคลาวด์ ขโมยโค้ดโมเดล AI Gemini 4 Hydrogen และ Gemini 4 Carbon"
+  },
+  {
+   "id": "1c0249d04992",
+   "title": "Google ยังไม่รอด Cyberattack ป่วนคริสต์มาส-ปีใหม่ โค้ดโมเดล AI โดนแฮก",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE80NWIxZXIwNTRNQkJPeWE5UlFJckVNelpsbDZLVXhCMmNVdmVZcnRxU193dk5iS2ZUMTcxVlBha3VXaG9QbldMOW4zSUZQSENCS3hFUnVodw?oc=5",
+   "source": "ประชาชาติธุรกิจ",
+   "published": 1798563436000,
+   "category": "general",
+   "quiet": false,
+   "th": "Google ยังไม่รอด Cyberattack ป่วนคริสต์มาส-ปีใหม่ โค้ดโมเดล AI โดนแฮก"
+  },
+  {
+   "id": "21022bb6a336",
+   "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+   "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+   "source": "TechCrunch",
+   "published": 1798560300000,
+   "category": "general",
+   "quiet": false,
+   "th": "การเดิมพันสตาร์ทอัพที่ใหญ่ที่สุดของ Nvidia ตั้งแต่ปี 2023 ตั้งแต่แล็บ AI ไปจนถึงหุ่นยนต์"
+  },
+  {
+   "id": "9029bbdd3760",
+   "title": "AI will get cheaper to use, and pricier to build, in 2027",
+   "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+   "source": "TechCrunch",
+   "published": 1798559100000,
+   "category": "general",
+   "quiet": false,
+   "th": "ในปี 2027 ค่าใช้จ่ายในการใช้ AI จะถูกลง แต่ค่าใช้จ่ายในการสร้าง AI จะแพงขึ้น"
+  },
+  {
+   "id": "e8437e1d3268",
+   "title": "จากชู้สาว สู่ “สายลับ” เจนเซน - อลิซ หวง สะเทือนวงการชิปโลก",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE53TW1NNHRsTXhyZ1Zqd1lvTUpDSzRueVNRTkI3VHptb3JMQmxwNkg0ZDByaUptMjRXWVhhME9CZHViZTRDUWp4OXMwVWRVY2JDRlE?oc=5",
+   "source": "TNN Thailand",
+   "published": 1798558392000,
+   "category": "people",
+   "quiet": false,
+   "th": "จากชู้สาว สู่ “สายลับ” เจนเซน - อลิซ หวง สะเทือนวงการชิปโลก"
+  },
+  {
+   "id": "2270658696fa",
+   "title": "60 of our biggest announcements in 2026",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+   "source": "Google AI",
+   "published": 1798556400000,
+   "category": "general",
+   "quiet": false,
+   "th": "60 ข่าวใหญ่ของเราในปี 2026"
+  },
+  {
+   "id": "3a38614c1e11",
+   "title": "The latest AI news we announced in December 2026",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+   "source": "Google AI",
+   "published": 1798556400000,
+   "category": "general",
+   "quiet": false,
+   "th": "ข่าวสารล่าสุดเกี่ยวกับ AI ที่เราประกาศเมื่อเดือนธันวาคม 2026"
+  },
+  {
+   "id": "410813efb31a",
+   "title": "PlayStation has been training AI on your personal data for months",
+   "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+   "source": "The Verge",
+   "published": 1798552634000,
+   "category": "general",
+   "quiet": false,
+   "th": "PlayStation ฝึก AI ด้วยข้อมูลส่วนบุคคลของคุณมาหลายเดือนแล้ว"
+  },
+  {
+   "id": "b693adb911cd",
+   "title": "Claude’s office suite is a logical step toward workplace slopification",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+   "source": "The Verge",
+   "published": 1798549200000,
+   "category": "general",
+   "quiet": false,
+   "th": "ชุดโปรแกรมสำนักงานของ Claude เป็นก้าวที่สมเหตุสมผลสู่การทำให้สถานที่ทำงานเป็นแบบสโลปิฟิเคชัน"
+  },
+  {
+   "id": "4ba18e54e15e",
+   "title": "A guide to Congress’ big plans for Big Tech",
+   "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+   "source": "The Verge",
+   "published": 1798549200000,
+   "category": "general",
+   "quiet": false,
+   "th": "คู่มือแผนการใหญ่ของสภาคองเกรสสำหรับบริษัทเทคโนโลยีรายใหญ่"
+  },
   {
    "id": "5f7be6b405c8",
    "title": "Anthropic removes Claude feature that silently scanned your devices",
@@ -224,6 +324,16 @@
    "category": "general",
    "quiet": false,
    "th": "“อย่าเชื่อ AI ทุกอย่าง” ผลการศึกษาค้นพบ AI ไม่ให้คำแนะนำทางการแพทย์ หากผู้ใช้งานแย้งกลับ"
+  },
+  {
+   "id": "eed3a006e410",
+   "title": "ฟิสิกส์ใหม่ของไซเบอร์ เพราะ AI ทำให้การโจมตีถูกลง แต่การป้องกันแพงขึ้น",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9yS3g3Y21XY1V0RmZrTVNSU0ppd1F6T0I5UWlvV2dyd1B0M3dfR1BldDloLV94OFFpb3dqN3NkM1YxWXBVZ0dfUGFaTGpleDlIellBRk40VWlBVUhuQXUwZ19PN2JmWkZwZGNXanBB?oc=5",
+   "source": "Techsauce",
+   "published": 1798436200000,
+   "category": "general",
+   "quiet": false,
+   "th": "ฟิสิกส์ใหม่ของไซเบอร์ เพราะ AI ทำให้การโจมตีถูกลง แต่การป้องกันแพงขึ้น"
   },
   {
    "id": "6a876ca13a2a",

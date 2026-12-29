@@ -1,10 +1,100 @@
 {
- "updated": 1798517457527,
+ "updated": 1798549101875,
  "failed": [
   "Import AI"
  ],
  "waiting": 0,
  "items": [
+  {
+   "id": "5f7be6b405c8",
+   "title": "Anthropic removes Claude feature that silently scanned your devices",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+   "source": "The Verge",
+   "published": 1798542689000,
+   "category": "general",
+   "quiet": false,
+   "th": "Anthropic ลบฟีเจอร์ Claude ที่สแกนอุปกรณ์ของคุณโดยไม่แจ้งให้ทราบ"
+  },
+  {
+   "id": "f95017903552",
+   "title": "SpaceXSI เปิดตัว Grok University แพลตฟอร์มเรียน AI ฟรี ดันผู้ใช้จากแค่ถาม-ตอบ สู่การสั่งงานอัตโนมัติ",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9VQUkwS1Y4SnJxblR1bWxCVnhzb1p2S3E2N3duV0hFU3ZheEdBcGk1WVp4OW5pUFlsYV9KdDk1ejdYLWVkTk5fbS1WcHBDbkh0c0Q4dGRtSGFfWXY1ZjY0ZmhMU3AzVWotbHB1OFBMRFF2Zw?oc=5",
+   "source": "Techsauce",
+   "published": 1798532823000,
+   "category": "model",
+   "quiet": false,
+   "th": "SpaceXSI เปิดตัว Grok University แพลตฟอร์มเรียน AI ฟรี ดันผู้ใช้จากแค่ถาม-ตอบ สู่การสั่งงานอัตโนมัติ"
+  },
+  {
+   "id": "71e09d8a5562",
+   "title": "Google AI ไล่ตาม OpenAI และ Anthropic ทันอีกครั้ง: จะสามารถกลับมาเป็นที่โปรดปรานของวอลล์สตรีทได้หรือไม่ในปี 2027?",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNamhvSnlEaFlzd2ZoQ0ZjbkJZSzdZSHRVWGcyNnNlOTkzaDEyMDZtLVRtbk1vamw4Zm9RaTg3dTF2ZFhpdVdRRGtNaVJGS29lcGsxVi1ySTNaaXJGdGVxYmYzbm5aRU85TWdkeG1zMlUzQVBSVzJyRmc5eFU2ZnJETTFXTnhNc3d6MU1HNjBkS2dlcjljOFlDUzZHeHRpWng4WU9HelozTEJqbnpybFhyS2RwbjB3Slp0VmFxWDgzLXJ6alphMVE?oc=5",
+   "source": "TradingKey",
+   "published": 1798531038000,
+   "category": "general",
+   "quiet": false,
+   "th": "Google AI ไล่ตาม OpenAI และ Anthropic ทันอีกครั้ง: จะสามารถกลับมาเป็นที่โปรดปรานของวอลล์สตรีทได้หรือไม่ในปี 2027?"
+  },
+  {
+   "id": "4eb5cf863577",
+   "title": "แซม อัลต์แมน แห่ง OpenAI อาจจะรู้ในสิ่งที่เราไม่รู้ ถึงได้กักตุนสิ่งจำเป็นและสร้าง \"ห้องใต้ดินคอนกรีตเสริมเหล็กหนา\"? | The Better",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1JY2hZVGFsbllmM2xkMVNFZ2VqRUJLeEMzeDZ0Vk8xdzVPYWVQSVZaMnNHU0ozeXU3eVZZcl83Tm9XRE0zV2FieHNMOHAwSThwc1VmWW5OZzRWQjNwTUVlSmpRS3J1NkFGQUxQUHZJNVFHWkFwSWVUbWF5cUxMZw?oc=5",
+   "source": "LINE TODAY",
+   "published": 1798523513000,
+   "category": "people",
+   "quiet": false,
+   "th": "แซม อัลต์แมน แห่ง OpenAI อาจจะรู้ในสิ่งที่เราไม่รู้ ถึงได้กักตุนสิ่งจำเป็นและสร้าง \"ห้องใต้ดินคอนกรีตเสริมเหล็กหนา\"? | The Better"
+  },
+  {
+   "id": "60288d0ea655",
+   "title": "MoganOCR-TR and TurkishOCR-Bench: A Vision-Language OCR Model and a Page-Level Benchmark for Turkish Document Parsing",
+   "url": "https://arxiv.org/abs/2612.41708",
+   "source": "arXiv",
+   "published": 1798520400000,
+   "category": "test",
+   "quiet": true,
+   "th": "MoganOCR-TR และ TurkishOCR-Bench: โมเดล OCR แบบภาพ-ภาษา และเกณฑ์มาตรฐานระดับหน้าสำหรับแยกวิเคราะห์เอกสารภาษาตุรกี"
+  },
+  {
+   "id": "e5682f7e90a3",
+   "title": "VMathCube: A Structured Benchmark of Vietnamese Mathematics across Curricular and Cognitive Dimensions",
+   "url": "https://arxiv.org/abs/2612.43147",
+   "source": "arXiv",
+   "published": 1798520400000,
+   "category": "test",
+   "quiet": true,
+   "th": "VMathCube: เกณฑ์มาตรฐานที่มีโครงสร้างของวิชาคณิตศาสตร์ในภาษาเวียดนามในมิติหลักสูตรและความรู้ความเข้าใจ"
+  },
+  {
+   "id": "3171cf674100",
+   "title": "Large-Scale Combinatorial Optimizations Using Reinforcement Learning: GPU-based Massively Parallel Environments and Benchmark",
+   "url": "https://arxiv.org/abs/2612.41642",
+   "source": "arXiv",
+   "published": 1798520400000,
+   "category": "test",
+   "quiet": true,
+   "th": "การเพิ่มประสิทธิภาพเชิงผสมผสานในระดับใหญ่โดยใช้การเรียนรู้เชิงเสริมแรง: สภาพแวดล้อมแบบขนานจำนวนมากที่ใช้ GPU และเกณฑ์มาตรฐาน"
+  },
+  {
+   "id": "1fae1f28e45a",
+   "title": "An Executable Benchmark for Faithful Evidence Revision in LLM-Based Scientific Synthesis",
+   "url": "https://arxiv.org/abs/2612.44205",
+   "source": "arXiv",
+   "published": 1798520400000,
+   "category": "test",
+   "quiet": true,
+   "th": "เกณฑ์มาตรฐานที่นำไปปฏิบัติได้สำหรับการทบทวนหลักฐานที่ถูกต้องในงานสังเคราะห์ทางวิทยาศาสตร์ที่ใช้ LLM"
+  },
+  {
+   "id": "228a40ba209a",
+   "title": "Can Personalized Agents Really Forget? A Multi-Scenario Benchmark for Selective Forgetting",
+   "url": "https://arxiv.org/abs/2612.44150",
+   "source": "arXiv",
+   "published": 1798520400000,
+   "category": "test",
+   "quiet": true,
+   "th": "เอเจนต์ที่ปรับให้เหมาะกับแต่ละบุคคลลืมได้จริงหรือ? เกณฑ์มาตรฐานแบบหลายสถานการณ์สำหรับการลืมแบบเลือกได้"
+  },
   {
    "id": "2b96b4deaec7",
    "title": "บทสรุป มรสุม เจนเซน หวง 2026 ลาออก-คืนเก้าอี้ Nvidia สะเทือนความมั่นคงโลกแค่ไหน ?",

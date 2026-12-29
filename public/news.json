@@ -1,10 +1,50 @@
 {
- "updated": 1798494009419,
+ "updated": 1798517457527,
  "failed": [
   "Import AI"
  ],
  "waiting": 0,
  "items": [
+  {
+   "id": "2b96b4deaec7",
+   "title": "บทสรุป มรสุม เจนเซน หวง 2026 ลาออก-คืนเก้าอี้ Nvidia สะเทือนความมั่นคงโลกแค่ไหน ?",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5RTlN5U1oxY3NpYWRSS09IVzRMb1pnd2hFbklCYkV0NDlsWll6UkdLWjFsekN0RFRvTEcxUnpOa28yczlZX2dvWnVYV25UREY1YkhRc0F0LXdwU0lwME5SejdB?oc=5",
+   "source": "springnews",
+   "published": 1798514880000,
+   "category": "people",
+   "quiet": false,
+   "th": "บทสรุป มรสุม เจนเซน หวง 2026 ลาออก-คืนเก้าอี้ Nvidia สะเทือนความมั่นคงโลกแค่ไหน ?"
+  },
+  {
+   "id": "cc5cd680429d",
+   "title": "สิงคโปร์สั่งฟ้อง Megaspeed สมคบคิดโอนย้ายเซิร์ฟเวอร์ชิป Nvidia",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9oenNCNG5qYTFVelFzY2Q5ZlNmaUdITVEyUzhCaXMxdDZTMWZpZ1JybWhKUkd1THVnMUFGcTJOTi1Yd0hmWXA4blJXSlZMMWxzVGFF?oc=5",
+   "source": "posttoday",
+   "published": 1798513560000,
+   "category": "general",
+   "quiet": false,
+   "th": "สิงคโปร์สั่งฟ้อง Megaspeed สมคบคิดโอนย้ายเซิร์ฟเวอร์ชิป Nvidia"
+  },
+  {
+   "id": "ba82dbb5aaa0",
+   "title": "Anthropic ถอดโมดูลใน Claude Desktop หลังถูกพบว่าเก็บข้อมูลเครื่องผู้ใช้งานโดยไม่แจ้งให้ทราบ",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbUJVTDVrM1VjVDhWeFp1SkswTks5OFFmcmozTm5heU5TcUMyY0l1UjktVkxBdHNXLXJoYXhxY3dXNkhacW03bjdOTmppU0E1UW9VWERCTS1TTUY3UHNGRE9IWW02eTM3OFgtOF81QUUyOW42aVlBek9wenRNTmQzTGc5RVc0S1p3QzkzMmVLeTFqLUYzUGV2NU84a2ZJM2pGVFpLVE1hZw?oc=5",
+   "source": "TechTalkThai",
+   "published": 1798507702000,
+   "category": "general",
+   "quiet": false,
+   "th": "Anthropic ถอดโมดูลใน Claude Desktop หลังถูกพบว่าเก็บข้อมูลเครื่องผู้ใช้งานโดยไม่แจ้งให้ทราบ"
+  },
+  {
+   "id": "107c36ddee9d",
+   "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+   "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+   "source": "TechCrunch",
+   "published": 1798497028000,
+   "category": "general",
+   "quiet": false,
+   "th": "ของขวัญจาก AI ที่มอบให้คนทำงานในปี 2027 อาจเป็นช่องโหว่ด้านความปลอดภัยที่ต้องแก้ไขมากขึ้น"
+  },
   {
    "id": "018aafb49a16",
    "title": "Can a word-guessing game keep AI under control?",

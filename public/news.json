@@ -1,10 +1,38 @@
 {
- "updated": 1798576924366,
- "failed": [
-  "Import AI"
- ],
- "waiting": 0,
+ "updated": 1798595421615,
+ "failed": [],
+ "waiting": 4,
  "items": [
+  {
+   "id": "94cef90110b9",
+   "title": "Google ถูกแฮก! คนร้ายขโมยโค้ด AI Gemini 2 โมเดล หลังเจาะระบบทดสอบบนคลาวด์ | การเงินธนาคาร",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE92QTRlRDhKaU0waFhlcE9JV1hsRDhNUkx5UGpuak1iTjZpYThQem4tRnRtd29kaGpWeFVYVXNwNGZMT05weXhqdno1TkJIU25Yb205OExR?oc=5",
+   "source": "LINE TODAY",
+   "published": 1798595027000,
+   "category": "test",
+   "quiet": false,
+   "th": "Google ถูกแฮก! คนร้ายขโมยโค้ด AI Gemini 2 โมเดล หลังเจาะระบบทดสอบบนคลาวด์ | การเงินธนาคาร"
+  },
+  {
+   "id": "dea8f7d721c5",
+   "title": "แฮกเกอร์เจาะระบบ Google ขโมยโค้ดโมเดล AI ขณะภัยไซเบอร์รุนแรงขึ้น",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9mcnY5SGF1ZDR2V3BlczNwelM2UmdFaWUyX0x3aHd4U1IxeFo5eXQxby1tc1hPOW5JMU83cXEwY0d4VHY2VkcyaHlyYTBjcGlmaVlrdnNsWGV4dw?oc=5",
+   "source": "bangkokbiznews",
+   "published": 1798593780000,
+   "category": "general",
+   "quiet": false,
+   "th": "แฮกเกอร์เจาะระบบ Google ขโมยโค้ดโมเดล AI ขณะภัยไซเบอร์รุนแรงขึ้น"
+  },
+  {
+   "id": "1ff46ccadd7a",
+   "title": "Google แจ้ง ก.ล.ต. สหรัฐ ถูกเจาะระบบทดสอบบนคลาวด์ โค้ด Gemini 4 Hydrogen และ Carbon ถูกคัดลอก โดย Bitcoinaddict",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBuRVlJdXFhdDZ3cVZRaGdhNG8wM3lHTGVXcWk4TzQ2dnFJNWtfcndhMGtYOTlQTzNpSHpzVU1NSnU5SnlyMFR0M2IwdXpZWVBpRl96OXRtNlB3cnZnUXFZVHhIUkFsdWxjZ1FiNXB3R3JkQQ?oc=5",
+   "source": "Investing.com",
+   "published": 1798583520000,
+   "category": "test",
+   "quiet": false,
+   "th": "Google แจ้ง ก.ล.ต. สหรัฐ ถูกเจาะระบบทดสอบบนคลาวด์ โค้ด Gemini 4 Hydrogen และ Carbon ถูกคัดลอก โดย Bitcoinaddict"
+  },
   {
    "id": "9b260ae5c0d8",
    "title": "เผยโดนโจมตีไซเบอร์ช่วงคริสต์มาส แฮกเกอร์เจาะระบบทดสอบบนคลาวด์ ขโมยโค้ดโมเดล AI Gemini 4 Hydrogen และ Gemini 4 Carbon",
@@ -74,6 +102,16 @@
    "category": "general",
    "quiet": false,
    "th": "ข่าวสารล่าสุดเกี่ยวกับ AI ที่เราประกาศเมื่อเดือนธันวาคม 2026"
+  },
+  {
+   "id": "0ddebfe9a8b0",
+   "title": "Google เปิดเผยการโจมตีทางไซเบอร์ที่กำหนดเป้าหมายสภาพแวดล้อมทดสอบโมเดล Gemini",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1NMlpfblpOM0lORlZHLWJ0Q09UeUgxN2JxMVZueU1mZE5taW1vT3p6eTdmRXNXV3ktSUo1c1ZlaVN6RmlROEt0UGlnT0lTMTVLakdwVHptZTFQRGwyMElHYnBzZ0ZMMnZwQmh2NlF4bw?oc=5",
+   "source": "Investing.com",
+   "published": 1798556160000,
+   "category": "test",
+   "quiet": false,
+   "th": "Google เปิดเผยการโจมตีทางไซเบอร์ที่กำหนดเป้าหมายสภาพแวดล้อมทดสอบโมเดล Gemini"
   },
   {
    "id": "410813efb31a",

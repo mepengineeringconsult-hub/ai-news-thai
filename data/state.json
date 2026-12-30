@@ -1,47 +1,8 @@
 {
  "initialized": true,
- "pending": [
-  {
-   "id": "6786eb116754",
-   "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
-   "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
-   "source": "TechCrunch",
-   "published": 1798588946000,
-   "category": "general",
-   "quiet": false,
-   "tries": 0
-  },
-  {
-   "id": "aedbdae572fd",
-   "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
-   "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
-   "source": "TechCrunch",
-   "published": 1798575300000,
-   "category": "general",
-   "quiet": false
-  },
-  {
-   "id": "2db4cf3b9fa8",
-   "title": "We dug, we pestered, we published: our favorite scoops of 2026",
-   "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
-   "source": "TechCrunch",
-   "published": 1798586636000,
-   "category": "general",
-   "quiet": false,
-   "tries": 0
-  },
-  {
-   "id": "1e753c59111c",
-   "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
-   "source": "The Verge",
-   "published": 1798584281000,
-   "category": "general",
-   "quiet": false,
-   "tries": 0
-  }
- ],
+ "pending": [],
  "notified": {
-  "Jensen Huang": 1798598524366
+  "Mustafa Suleyman": 1798643566767,
+  "Jensen Huang": 1798643566767
  }
 }

@@ -1,8 +1,170 @@
 {
- "updated": 1798595421615,
- "failed": [],
- "waiting": 4,
+ "updated": 1798621966767,
+ "failed": [
+  "Import AI"
+ ],
+ "waiting": 0,
  "items": [
+  {
+   "id": "32e1340e8b14",
+   "title": "คนสร้าง AI เองยังหวั่น Mustafa Suleyman เปิด 15 คำทำนายปี 2027 ปีที่โลกอาจต้องยอมเบรก",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBOd05SUnA5Q3FRSUU4WnNVeVpBRXVGR0xZM3I4ZTBiY3E3Mk5BTHlabk5YOXpoMDBKWnNzeEpwcF83VE5hYnpnQm12Y1FYbkMxM1ZLczVEWldQNlFlcHJLWUtwVUMza29CZVRXVXVNZVE?oc=5",
+   "source": "Techsauce",
+   "published": 1798619369000,
+   "category": "people",
+   "quiet": false,
+   "th": "คนสร้าง AI เองยังหวั่น Mustafa Suleyman เปิด 15 คำทำนายปี 2027 ปีที่โลกอาจต้องยอมเบรก"
+  },
+  {
+   "id": "e17f95ec171a",
+   "title": "แฮ็กเกอร์เจาะระบบกูเกิลช่วงคริสต์มาส ขโมยโค้ด AI รุ่นล้ำหน้า Gemini 4",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5nWkowOTFUdU9pVF84UDhCVnRtQ1JtS0ZsQ055UEJwVnBzSkUwOEo2azNYLXlLc3doelZzaS1pdVpBUmRJT2JlclYyM01oc3Nvb0pITWkyQQ?oc=5",
+   "source": "แนวหน้า",
+   "published": 1798616989000,
+   "category": "general",
+   "quiet": false,
+   "th": "แฮ็กเกอร์เจาะระบบกูเกิลช่วงคริสต์มาส ขโมยโค้ด AI รุ่นล้ำหน้า Gemini 4"
+  },
+  {
+   "id": "e3ee95f98524",
+   "title": "NYT อ้างเอกสาร โยง เจนเซน หวง (Jensen Huang) หนุน Megaspeed ผู้ป้อน AI ให้ธุรกิจจีน Nvidia ไม่แสดงความเห็น",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1nRTVxeFZyWXNtMUVEZXpoM3hzSmtTU1hOVmtMdW00RzB1Ym00YmpWNzIzOERwd0NYRm5xQVhkNGJvbXI0TTJ1aFFyaXdmZG9yalpkU0FpNERkZHpKTjNaSFBGWXVqX2pBZ2FOOUY3YjNtUQ?oc=5",
+   "source": "Investing.com",
+   "published": 1798608780000,
+   "category": "people",
+   "quiet": false,
+   "th": "NYT อ้างเอกสาร โยง เจนเซน หวง (Jensen Huang) หนุน Megaspeed ผู้ป้อน AI ให้ธุรกิจจีน Nvidia ไม่แสดงความเห็น"
+  },
+  {
+   "id": "143787a89878",
+   "title": "กูเกิลเผย แฮกเกอร์เจาะระบบช่วงคริสต์มาส ฉกซอร์สโค้ดโมเดล AI ตัวท็อป Gemini 4",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1URnNqbUlNbDgwTDRMYklWaEpROW52YnJMNGIzUVlOQ2VtNlEwNHl5N21JM1NCVW9sTTZzc2tERzIzOGR3TnhnWmwwN2hiVG9TYkF2R0NjZ1Y5WEE?oc=5",
+   "source": "thairath.co.th",
+   "published": 1798607516000,
+   "category": "general",
+   "quiet": false,
+   "th": "กูเกิลเผย แฮกเกอร์เจาะระบบช่วงคริสต์มาส ฉกซอร์สโค้ดโมเดล AI ตัวท็อป Gemini 4"
+  },
+  {
+   "id": "bd9c6445e89c",
+   "title": "Google ถูกแฮกโมยโค้ด Gemini 4 ถึง 2 รุ่น",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1OSm13Z05zRDV1ODQ4S1FuNkM0Y2FXdjdyYTdUd3dYTEhvQUtoeGlld3lYNk96LXJoYVZtTFJSbXo2Qkh3OTZaTTF4NGE3dXhhenlNY3ZhZ1FOaldEZUtiX0Vra3V6R29MVVl4dUtwUWo?oc=5",
+   "source": "iT24Hrs by ปานระพี",
+   "published": 1798607002000,
+   "category": "general",
+   "quiet": false,
+   "th": "Google ถูกแฮกโมยโค้ด Gemini 4 ถึง 2 รุ่น"
+  },
+  {
+   "id": "2c6f62c83eb0",
+   "title": "TeamworkBench: A Paradigm-Agnostic Benchmark for Multi-Agent Collaboration in Minecraft",
+   "url": "https://arxiv.org/abs/2612.45869",
+   "source": "arXiv",
+   "published": 1798606800000,
+   "category": "test",
+   "quiet": true,
+   "th": "TeamworkBench: เกณฑ์มาตรฐานที่ไม่จำกัดรูปแบบสำหรับการทำงานร่วมกันของเอเจนต์หลายตัวใน Minecraft"
+  },
+  {
+   "id": "6dcc65b0c069",
+   "title": "Rethinking Progress in Attribute-Missing Graph Clustering: A Benchmark and a Simple Scalable Framework",
+   "url": "https://arxiv.org/abs/2612.45764",
+   "source": "arXiv",
+   "published": 1798606800000,
+   "category": "test",
+   "quiet": true,
+   "th": "การทบทวนความคืบหน้าในการจัดกลุ่มกราฟที่มีแอตทริบิวต์ขาดหายไป: เกณฑ์มาตรฐานและเฟรมเวิร์กที่ปรับขนาดได้ง่าย"
+  },
+  {
+   "id": "7844e73720a5",
+   "title": "Macular Thickness and Centre-Involving Diabetic Macular Edema from Infrared Fundus Images: A Controlled Benchmark of OCT-Supervised Methods on Public Data",
+   "url": "https://arxiv.org/abs/2612.46172",
+   "source": "arXiv",
+   "published": 1798606800000,
+   "category": "test",
+   "quiet": true,
+   "th": "ความหนาของจุดรับภาพตาและภาวะบวมน้ำที่จุดรับภาพตาจากโรคเบาหวานที่เกี่ยวข้องกับบริเวณศูนย์กลางจากภาพจอประสาทตาด้วยอินฟราเรด: เกณฑ์มาตรฐานที่มีการควบคุมของวิธีการที่ใช้ OCT เป็นตัวกำกับดูแลด้วยข้อมูลสาธารณะ"
+  },
+  {
+   "id": "28a10aef7202",
+   "title": "อุตสาหกรรม AI เริ่มหันไปใช้เทคโนโลยีที่เล็กลงและมีประสิทธิภาพมากขึ้น",
+   "url": "https://news.google.com/rss/articles/CBMi3AZBVV95cUxOcWY3ZzNHaC1tZHhMNlNJbF8zeWVXZjhLTktqZUl3blVQaUJfSmpoSmpNaUo1VHl0S2F4T1dWVzhFYkxUZXlZZXBHWFI1XzdBMHZqeVpEaFdPbENVQnJNWmQ5dlczd3V1cnFfd0JhbzdzbXFXUzhCU3RoUElKUGRTN09Yd01LYUQ3a0NoNjVablRlMVBRNFJjLWN4QmNpWU51dE10b18yN3k5ZjRyUnE5NENILVBYN2ItNF9URHh6ay1xenJMR3ZMY0l2UnlpR05WMUo5dFpKY3JHSnNReXBOa3VVRGU1bkZQTEM3UjRxa0RsNTZZcEp6TG5OS3VIODhwbllneVlydnRjSGo3VUd6SzZXb2IzUEZWSVVIbGt4Tzh6UkxQMi1hUlNldlJXeXdvYXFFUDRSRGNoQVR1YXhOdXlYX0RwVS1HX2tuMFdValJ1c2VIVWJ5akQyWFdPR3NhMVMzdTRCS3JvNWNQbWNKak5oVTVpNmQ3cmtvVW9ZU1FkajdUbnJEbFBUVHdlZzJIbDVabVZPV29kY1NZa0xXWUtnM2U2ZHh1VGdhQkgyUXhPRUgzUFZQaFJENDVNNVBEZ0FsLUhyTHBhTTNTcUdIWkNQUzBsLWFjRXkwYnFjMFVFdEJrWG9SWnFSWkxjbExCekRYSmRUWWJIaWQ3TnBuSVo2UURQMzhZYTRjM1NWRFVyc0FFZ0pjODZzRXlXek5QdkVfZHVKN1hFOUphRmwyNkV0amgxYXF0WTZjSFBySGctc0c2el9UM1pkRU5EYmhKT0dDTTFvQlVST0UxSkxtdHctaTZsemhXbHFVdml6bzB0OTNienpCNGFMSndJUVFZbkNqbjR3UXM0OWNwTjJGc1BrdWlPeFVucWN6T1hKcVF4R01Ndm5jWUxMQjRTZG5ycjBCY3J4RFI0emwxNUVKckdLQkRKVHc0NWRsTVB4eWYycnZNS2l2VVozY28yRmtJbGx2bDVnZEhYT0FsekVCZ2pKZklrYm1kQ2VxTy11bjJKazN4ZkoySG1mSFZiaU0yYkZnQXY0WjdpeW9ZMG01TFJJSEt2b0JielM2ZjNpeDB4MUFhMXNGQ3NQZmhvdlhzV0hCRFBwVTdmWWhlS0VTNDlxZWs5TzVSOG5GTg?oc=5",
+   "source": "IDNFinancials",
+   "published": 1798606800000,
+   "category": "general",
+   "quiet": false,
+   "th": "อุตสาหกรรม AI เริ่มหันไปใช้เทคโนโลยีที่เล็กลงและมีประสิทธิภาพมากขึ้น"
+  },
+  {
+   "id": "e8f2a5945921",
+   "title": "Three-Arm Evaluation of the CliniAtlas Agentic Harness on the Full 525-Case HealthBench Professional Benchmark",
+   "url": "https://arxiv.org/abs/2612.35713",
+   "source": "arXiv",
+   "published": 1798606800000,
+   "category": "test",
+   "quiet": true,
+   "th": "การประเมินสายรัด CliniAtlas Agentic แบบสามกลุ่มตามเกณฑ์มาตรฐาน HealthBench Professional สำหรับเคสทั้งหมด 525 เคส"
+  },
+  {
+   "id": "24e0d478435b",
+   "title": "LIVE: An LLM-assisted Multi-Image Visual Hallucination Evaluation Benchmark",
+   "url": "https://arxiv.org/abs/2611.35892",
+   "source": "arXiv",
+   "published": 1798606800000,
+   "category": "test",
+   "quiet": true,
+   "th": "LIVE: เกณฑ์มาตรฐานการประเมินภาพหลอนภาพหลายภาพที่ได้รับการช่วยเหลือจาก LLM"
+  },
+  {
+   "id": "1886bf2c7915",
+   "title": "กูเกิลยังไม่รอด! เจอแฮ็กเกอร์เจาะระบบ ขโมยโค้ด AI Gemini 4 สองโมเดล | The Bangkok Insight",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBGSUlGUWZFWjlzWTZzcFdsRVlBZ0UxSk5tRjZ2czl1ZU1vdHVnYTlvR1BicjFfRmpuUld1ZUFnb1U4Z0R6UEZuTmpnY05SN1RlUElzLUJHYXRscXUwdks5cGk3b2hDb01pS2NfaWgyQU5FNjBqb0VpZFR6dTB3UQ?oc=5",
+   "source": "LINE TODAY",
+   "published": 1798605675000,
+   "category": "general",
+   "quiet": false,
+   "th": "กูเกิลยังไม่รอด! เจอแฮ็กเกอร์เจาะระบบ ขโมยโค้ด AI Gemini 4 สองโมเดล | The Bangkok Insight"
+  },
+  {
+   "id": "506388083940",
+   "title": "กูเกิลก็ไม่รอด ถูกแฮกเกอร์ขโมยโค้ด AI ‘Gemini’ 2 รุ่นใหม่ ยันข้อมูลลูกค้าปลอดภัย",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBDeGloNmEzTkFrUVVvdlNic0taTUtZNGh2X0NobFhTYWo2VjBoU3R5VzFxR1NOMXJJR0ZXc2ZMdlZuY3g4RjdrUHBjQm54U05pRk1IanY2aVBwTGc?oc=5",
+   "source": "Matichon Online",
+   "published": 1798601976000,
+   "category": "model",
+   "quiet": false,
+   "th": "กูเกิลก็ไม่รอด ถูกแฮกเกอร์ขโมยโค้ด AI ‘Gemini’ 2 รุ่นใหม่ ยันข้อมูลลูกค้าปลอดภัย"
+  },
+  {
+   "id": "9a2ab2e64718",
+   "title": "ขนาด Google ยังโดนแฮก โค้ด Gemini 4 บางเวอร์ชันถูกขโมยจากระบบทดสอบ",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAwZS1vaG8wbFNldTYyaHJSVFI5OVpQbjlRZGdUck9uTk9ISU5WRmdSSElZTUdmZkR0RmNQODRMa1hxd1RRMVlaNzl2bEJIcml1UV9keTdXT3k4a2VZalNDUm5WSEJBY0lLbE15UEd3cFRXbWxW?oc=5",
+   "source": "Techsauce",
+   "published": 1798599007000,
+   "category": "test",
+   "quiet": false,
+   "th": "ขนาด Google ยังโดนแฮก โค้ด Gemini 4 บางเวอร์ชันถูกขโมยจากระบบทดสอบ"
+  },
+  {
+   "id": "5c47c6f82e08",
+   "title": "\"ดร.กอบศักดิ์\" เตือนขนาด Google ยังโดนแฮกเกอร์ ย้ำโลกเปลี่ยนจริง AI ทำให้การ Hacked เกิดขึ้นง่ายขึ้นมาก!!",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9tZ3E5cEx3WHRjTWNOWHlocTNjVGFVN1NidGNKbkpFYzRxV2RqbHhSS2tBRjM2MWhMRlFveWZEVDVNRFpEeUxHejhrQm5XUk0?oc=5",
+   "source": "www.topnews.co.th",
+   "published": 1798597809000,
+   "category": "general",
+   "quiet": false,
+   "th": "\"ดร.กอบศักดิ์\" เตือนขนาด Google ยังโดนแฮกเกอร์ ย้ำโลกเปลี่ยนจริง AI ทำให้การ Hacked เกิดขึ้นง่ายขึ้นมาก!!"
+  },
+  {
+   "id": "1a304b58afd1",
+   "title": "Google ยืนยัน แฮกเกอร์ขโมยโค้ดโมเดล Gemini สองรุ่น",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVWtnbkVmVVN0Tkg0TVJfUkNBWTlQNk9hRldtc3YxOGU0Q1lLUk1xWklVQkptclpNdTZEYzFMYnJfWkN0UXNWNlQzUVlRbC1XVVlBdlpBRmVHZDR3Q2R0b0lWTU1NQXBqZ2ZfdTBIQVQwc1pPb2tYUFZ2NWRvam1LTVFqbDd2ZVBvT0dwMFkyU01kV2UyUGY4TUJNVzVVTVFrR3dmejBKSkxvZUQyRXpfUE5PUlk4MlZjTDV3?oc=5",
+   "source": "TradingKey",
+   "published": 1798596328000,
+   "category": "general",
+   "quiet": false,
+   "th": "Google ยืนยัน แฮกเกอร์ขโมยโค้ดโมเดล Gemini สองรุ่น"
+  },
   {
    "id": "94cef90110b9",
    "title": "Google ถูกแฮก! คนร้ายขโมยโค้ด AI Gemini 2 โมเดล หลังเจาะระบบทดสอบบนคลาวด์ | การเงินธนาคาร",
@@ -24,6 +186,36 @@
    "th": "แฮกเกอร์เจาะระบบ Google ขโมยโค้ดโมเดล AI ขณะภัยไซเบอร์รุนแรงขึ้น"
   },
   {
+   "id": "6786eb116754",
+   "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+   "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+   "source": "TechCrunch",
+   "published": 1798588946000,
+   "category": "general",
+   "quiet": false,
+   "th": "Meta ได้เล่าเรื่องราวที่สดใสเกี่ยวกับ AI แต่ในที่ส่วนตัว หัวหน้าฝ่าย AI ของบริษัทกลับวาดภาพที่แตกต่างออกไป"
+  },
+  {
+   "id": "2db4cf3b9fa8",
+   "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+   "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+   "source": "TechCrunch",
+   "published": 1798586636000,
+   "category": "general",
+   "quiet": false,
+   "th": "เราขุดคุ้ย เราตื๊อ เราตีพิมพ์: ข่าวเด็ดที่เราชอบในปี 2026"
+  },
+  {
+   "id": "1e753c59111c",
+   "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+   "source": "The Verge",
+   "published": 1798584281000,
+   "category": "general",
+   "quiet": false,
+   "th": "หัวหน้าฝ่าย AI ของ Meta เรียกมนุษย์ว่า ‘โง่’ และคาดการณ์สังคมหลังยุค AI ที่มนุษย์ไม่ต้องทำงาน"
+  },
+  {
    "id": "1ff46ccadd7a",
    "title": "Google แจ้ง ก.ล.ต. สหรัฐ ถูกเจาะระบบทดสอบบนคลาวด์ โค้ด Gemini 4 Hydrogen และ Carbon ถูกคัดลอก โดย Bitcoinaddict",
    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBuRVlJdXFhdDZ3cVZRaGdhNG8wM3lHTGVXcWk4TzQ2dnFJNWtfcndhMGtYOTlQTzNpSHpzVU1NSnU5SnlyMFR0M2IwdXpZWVBpRl96OXRtNlB3cnZnUXFZVHhIUkFsdWxjZ1FiNXB3R3JkQQ?oc=5",
@@ -32,6 +224,16 @@
    "category": "test",
    "quiet": false,
    "th": "Google แจ้ง ก.ล.ต. สหรัฐ ถูกเจาะระบบทดสอบบนคลาวด์ โค้ด Gemini 4 Hydrogen และ Carbon ถูกคัดลอก โดย Bitcoinaddict"
+  },
+  {
+   "id": "aedbdae572fd",
+   "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+   "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+   "source": "TechCrunch",
+   "published": 1798575300000,
+   "category": "general",
+   "quiet": false,
+   "th": "ซีอีโอของ XPeng กล่าวว่าหุ่นยนต์ฮิวแมนนอยด์อาจทำกำไรได้มากกว่ารถยนต์ของบริษัท"
   },
   {
    "id": "9b260ae5c0d8",
@@ -174,6 +376,16 @@
    "th": "Google AI ไล่ตาม OpenAI และ Anthropic ทันอีกครั้ง: จะสามารถกลับมาเป็นที่โปรดปรานของวอลล์สตรีทได้หรือไม่ในปี 2027?"
   },
   {
+   "id": "3e30753e1845",
+   "title": "สิงคโปร์ประเดิมฟ้องร้อง “เมกะสปีด” อดีตบริษัทชู้หวง-ปมย้ายเซิร์ฟเวอร์ชิปเอ็นวิเดีย | Khaosod",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5YdGlxaUVIRmF2Szh6NjF0X1V0cmJ0TlZPRjhQemhoMEc2QW9MZFRPQ3ZOaHZtUHNWSkZQeU5PZWVuTndyMFNVSTJCTHBfTXlDUkQ4RndvRW5EZGg1QWN2OUVFT1Y0cGpENzU2bG9PbUhUajhaM3RmTUtqNHQ3Zw?oc=5",
+   "source": "LINE TODAY",
+   "published": 1798526555000,
+   "category": "general",
+   "quiet": false,
+   "th": "สิงคโปร์ประเดิมฟ้องร้อง “เมกะสปีด” อดีตบริษัทชู้หวง-ปมย้ายเซิร์ฟเวอร์ชิปเอ็นวิเดีย | Khaosod"
+  },
+  {
    "id": "4eb5cf863577",
    "title": "แซม อัลต์แมน แห่ง OpenAI อาจจะรู้ในสิ่งที่เราไม่รู้ ถึงได้กักตุนสิ่งจำเป็นและสร้าง \"ห้องใต้ดินคอนกรีตเสริมเหล็กหนา\"? | The Better",
    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1JY2hZVGFsbllmM2xkMVNFZ2VqRUJLeEMzeDZ0Vk8xdzVPYWVQSVZaMnNHU0ozeXU3eVZZcl83Tm9XRE0zV2FieHNMOHAwSThwc1VmWW5OZzRWQjNwTUVlSmpRS3J1NkFGQUxQUHZJNVFHWkFwSWVUbWF5cUxMZw?oc=5",
@@ -252,6 +464,16 @@
    "category": "general",
    "quiet": false,
    "th": "สิงคโปร์สั่งฟ้อง Megaspeed สมคบคิดโอนย้ายเซิร์ฟเวอร์ชิป Nvidia"
+  },
+  {
+   "id": "9f63ac84bd33",
+   "title": "เปิดโผ 10 ความเสี่ยงโลกปี 2027 “AI คลั่ง” แซงหน้าสงครามการเมือง ขึ้นแท่นภัยคุกคามเบอร์หนึ่ง",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE43VGMta2NLdVZqVWs3N1NrNmdENlZuOEpqN19qdEYtLXZqb3BjS0FhalZjcDgxcXByNGFMdHVsMjBka2JpdzNYVm9oN3ZCUTEwclppd0N3QVItWXVQdHVjNnBqSWJqcUotSkpDM1M5YTdfUQ?oc=5",
+   "source": "thestandard.co",
+   "published": 1798511875000,
+   "category": "general",
+   "quiet": false,
+   "th": "เปิดโผ 10 ความเสี่ยงโลกปี 2027 “AI คลั่ง” แซงหน้าสงครามการเมือง ขึ้นแท่นภัยคุกคามเบอร์หนึ่ง"
   },
   {
    "id": "ba82dbb5aaa0",

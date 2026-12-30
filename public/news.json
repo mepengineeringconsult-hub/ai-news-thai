@@ -1,8 +1,40 @@
 {
- "updated": 1798650891977,
- "failed": [],
- "waiting": 7,
+ "updated": 1798671239342,
+ "failed": [
+  "Import AI"
+ ],
+ "waiting": 0,
  "items": [
+  {
+   "id": "6bfa8627c3b7",
+   "title": "2026 ปีชงวงการ AI: Agent แผลงฤทธิ์ ศึกเทคโนโลยีอเมริกา-จีนเดือด มรสุมข่าวฉาว Nvidia",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9BNmxkUk1wdXR5eHJFaXBhZXZVT1ljTmUtNjVOazl3X3lXOXpQVUtuWVk5S21lb21fSV91ZDBMR1cwRVQ3S2tkYndyaG5tdkMxcUZJLWpGM1JDai1HelE?oc=5",
+   "source": "ผู้จัดการออนไลน์",
+   "published": 1798656420000,
+   "category": "general",
+   "quiet": false,
+   "th": "2026 ปีชงวงการ AI: Agent แผลงฤทธิ์ ศึกเทคโนโลยีอเมริกา-จีนเดือด มรสุมข่าวฉาว Nvidia"
+  },
+  {
+   "id": "abdceff32b3e",
+   "title": "How to get the AI pop-ups in your Google Docs to go away",
+   "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+   "source": "TechCrunch",
+   "published": 1798644420000,
+   "category": "general",
+   "quiet": false,
+   "th": "วิธีปิดป๊อปอัป AI ใน Google เอกสาร"
+  },
+  {
+   "id": "8fc32d896660",
+   "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+   "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+   "source": "The Verge",
+   "published": 1798640927000,
+   "category": "general",
+   "quiet": false,
+   "th": "FBI กำลังตรวจสอบการรั่วไหลของโค้ด AI Gemini ของ Google"
+  },
   {
    "id": "21e96f07ea38",
    "title": "หุ้นกลุ่มความปลอดภัยทางไซเบอร์พุ่งขึ้นก่อนเปิดตลาด หลังเกิดเหตุขโมยโค้ดโมเดล Gemini ของ Google",
@@ -12,6 +44,36 @@
    "category": "general",
    "quiet": false,
    "th": "หุ้นกลุ่มความปลอดภัยทางไซเบอร์พุ่งขึ้นก่อนเปิดตลาด หลังเกิดเหตุขโมยโค้ดโมเดล Gemini ของ Google"
+  },
+  {
+   "id": "d59403fd4f35",
+   "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+   "source": "The Verge",
+   "published": 1798635600000,
+   "category": "general",
+   "quiet": false,
+   "th": "Nvidia ให้ทุนสนับสนุนบริษัท AI จำนวนมาก แต่ตอนนี้อาจปล่อยให้บริษัทเหล่านั้นต้องลำบาก"
+  },
+  {
+   "id": "0663f045dc6f",
+   "title": "The year AI hacked it all",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+   "source": "The Verge",
+   "published": 1798632000000,
+   "category": "general",
+   "quiet": false,
+   "th": "ปีที่ AI แฮ็กทุกอย่าง"
+  },
+  {
+   "id": "883136570bdb",
+   "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+   "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+   "source": "The Verge",
+   "published": 1798628448000,
+   "category": "general",
+   "quiet": false,
+   "th": "Google ยกเลิกฟีเจอร์ AI ของ Pixel อีกฟีเจอร์ที่เคยโปรโมตตอนเปิดตัว"
   },
   {
    "id": "85c3231d49ef",
@@ -44,6 +106,16 @@
    "th": "แฮ็กเกอร์เจาะระบบกูเกิลช่วงคริสต์มาส ขโมยโค้ด AI รุ่นล้ำหน้า Gemini 4"
   },
   {
+   "id": "bcff818bd0d7",
+   "title": "Google ก็ไม่รอด แฮ็กเกอร์ขโมยโค้ดโมเดล AI-ด้านผู้เชี่ยวชาญชี้ บริษัท AI เสี่ยงตกเป็นเป้า",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5RQnh3cEIteVZ5TUstTFh0VzFQRlFWYlFwRFpfMEVaVUNFWm1tVS1UX2lpc2ZwM2thd2NtUlM4YTkwajNTcEQyTXlwTWt5LTR0NklQOVVOdk5DaFhxV3Z2YTJ3?oc=5",
+   "source": "efin.finance",
+   "published": 1798609803000,
+   "category": "general",
+   "quiet": false,
+   "th": "Google ก็ไม่รอด แฮ็กเกอร์ขโมยโค้ดโมเดล AI-ด้านผู้เชี่ยวชาญชี้ บริษัท AI เสี่ยงตกเป็นเป้า"
+  },
+  {
    "id": "e3ee95f98524",
    "title": "NYT อ้างเอกสาร โยง เจนเซน หวง (Jensen Huang) หนุน Megaspeed ผู้ป้อน AI ให้ธุรกิจจีน Nvidia ไม่แสดงความเห็น",
    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1nRTVxeFZyWXNtMUVEZXpoM3hzSmtTU1hOVmtMdW00RzB1Ym00YmpWNzIzOERwd0NYRm5xQVhkNGJvbXI0TTJ1aFFyaXdmZG9yalpkU0FpNERkZHpKTjNaSFBGWXVqX2pBZ2FOOUY3YjNtUQ?oc=5",
@@ -52,6 +124,16 @@
    "category": "people",
    "quiet": false,
    "th": "NYT อ้างเอกสาร โยง เจนเซน หวง (Jensen Huang) หนุน Megaspeed ผู้ป้อน AI ให้ธุรกิจจีน Nvidia ไม่แสดงความเห็น"
+  },
+  {
+   "id": "ff0a51c0a974",
+   "title": "Alphabet เผยแฮกเกอร์เจาะระบบขโมยโค้ดโมเดล AI Gemini 4 Hydrogen และ ตัว Carbon ของ Google ไป ช่วงคริสต์มาส",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5CZTdRb2FkbFBYYmhLZ3J6bHExbnpRYjhQengxT2FBR0ZKOFdDOGlOakNiU1RhbHhibW9ZeTQwTXlNRl9pWXNteHYtcw?oc=5",
+   "source": "สำนักข่าวบริคอินโฟ",
+   "published": 1798608184000,
+   "category": "general",
+   "quiet": false,
+   "th": "Alphabet เผยแฮกเกอร์เจาะระบบขโมยโค้ดโมเดล AI Gemini 4 Hydrogen และ ตัว Carbon ของ Google ไป ช่วงคริสต์มาส"
   },
   {
    "id": "143787a89878",

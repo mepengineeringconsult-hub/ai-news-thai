@@ -1,10 +1,28 @@
 {
- "updated": 1798621966767,
- "failed": [
-  "Import AI"
- ],
- "waiting": 0,
+ "updated": 1798650891977,
+ "failed": [],
+ "waiting": 7,
  "items": [
+  {
+   "id": "21e96f07ea38",
+   "title": "หุ้นกลุ่มความปลอดภัยทางไซเบอร์พุ่งขึ้นก่อนเปิดตลาด หลังเกิดเหตุขโมยโค้ดโมเดล Gemini ของ Google",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNU1JYbHduYlJYLUh2ZTVHdUxyME5KTlJld2ZIVFRUbnUzQjhIVmh0ZkVldVJwSkx0LTlVWVkyc1o1a2VJMWE5TGRBQ3BzRFplNWlJSVZiUXBwc1RPTjhJWmFxU0N1aGhPdzRTQ1lSdDdRRVBacmp0ZmNiX3YzUDdrdnlVdDlZb0VGZ0Q0NjBZSnpPZjVKMklTeUl3dUljeGh5LWpxU05BNFh2SmRFQ1ZUSjBRSkpwaEFUMUZyNEZ5cGZTNE9jUWtOeFBJbw?oc=5",
+   "source": "TradingKey",
+   "published": 1798638720000,
+   "category": "general",
+   "quiet": false,
+   "th": "หุ้นกลุ่มความปลอดภัยทางไซเบอร์พุ่งขึ้นก่อนเปิดตลาด หลังเกิดเหตุขโมยโค้ดโมเดล Gemini ของ Google"
+  },
+  {
+   "id": "85c3231d49ef",
+   "title": "Google ถูกแฮก Gemini 4 Hydrogen และ Carbon ช่วงคริสต์มาส 2026 ยันไม่กระทบข้อมูลผู้ใช้และโมเดลรุ่นใหม่",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ZLW9lSUtLa09BREp3azdLVFdDMXE4cnZ3U2Z3NW1VWlQ0RGh5bVk1SW9UV3BkcjBKSUdJeUNvMU9QTERUNE1mUGI4Rk13b1dUZ0pvTko2UW5VbzhJNTA3OE0tLWJZcHNJU3Rwa0tUcV9hUQ?oc=5",
+   "source": "DroidSans",
+   "published": 1798626251000,
+   "category": "model",
+   "quiet": false,
+   "th": "Google ถูกแฮก Gemini 4 Hydrogen และ Carbon ช่วงคริสต์มาส 2026 ยันไม่กระทบข้อมูลผู้ใช้และโมเดลรุ่นใหม่"
+  },
   {
    "id": "32e1340e8b14",
    "title": "คนสร้าง AI เองยังหวั่น Mustafa Suleyman เปิด 15 คำทำนายปี 2027 ปีที่โลกอาจต้องยอมเบรก",
@@ -134,6 +152,16 @@
    "category": "model",
    "quiet": false,
    "th": "กูเกิลก็ไม่รอด ถูกแฮกเกอร์ขโมยโค้ด AI ‘Gemini’ 2 รุ่นใหม่ ยันข้อมูลลูกค้าปลอดภัย"
+  },
+  {
+   "id": "cd3433c65faa",
+   "title": "5 ซีอีโอยักษ์ใหญ่ด้านเทคโนโลยี รวมถึงอโมเดอีและมัสก์ เตรียมเข้าตอบข้อซักถามต่อสภาคองเกรสสหรัฐฯ ในเดือนกุมภาพันธ์ 2027",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQcEQ4emM1N0F1S3BWOGRxN3NXQml0WWVwRWFSZXBVY0lPX1RqOFRpdXBteTVXWXBoUHEwWFR4Y2stMWpLaHdhRU5IR1ZKYjYyZzlhVFh4b2xFOXRZaXRPdnlveF83UnYwOUF1RjlqMHJZLTdOc2V2SnpQalhnSWNud2lKZHk2OTJ0cGQ4aUplMjZ6M1ZmSDBULTA4NUFTRWZTMGVEOG1QZ1pzb09xWWRrLTlqbU5fZVVLMDFDN3VXVE1DV2dWWFA2RA?oc=5",
+   "source": "TradingKey",
+   "published": 1798601138000,
+   "category": "people",
+   "quiet": false,
+   "th": "5 ซีอีโอยักษ์ใหญ่ด้านเทคโนโลยี รวมถึงอโมเดอีและมัสก์ เตรียมเข้าตอบข้อซักถามต่อสภาคองเกรสสหรัฐฯ ในเดือนกุมภาพันธ์ 2027"
   },
   {
    "id": "9a2ab2e64718",

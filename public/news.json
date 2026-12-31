@@ -1,10 +1,30 @@
 {
- "updated": 1798671239342,
+ "updated": 1798688059883,
  "failed": [
   "Import AI"
  ],
  "waiting": 0,
  "items": [
+  {
+   "id": "2cb437d11bc9",
+   "title": "พบมีคนใช้ ChatGPT 6.3 Astra กู้รหัสเครื่องที่ถูก BitLocker ล็อกจนเข้า Windows ไม่ได้ โดยไม่ต้องใช้ Recovery Key",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5WRldzZVlKLWtzNklaemQyVFktWml6MnprVHZ1YTdPMFVMMEdORmpDdmZDWTZ4SDBFaVlYUFAzbEg4dTdiMVhMcGEycXNETlg3S0lvcFNaelV4Nk9qVFVxdkpsODlqVDJC?oc=5",
+   "source": "DroidSans",
+   "published": 1798684341000,
+   "category": "general",
+   "quiet": false,
+   "th": "พบมีคนใช้ ChatGPT 6.3 Astra กู้รหัสเครื่องที่ถูก BitLocker ล็อกจนเข้า Windows ไม่ได้ โดยไม่ต้องใช้ Recovery Key"
+  },
+  {
+   "id": "753a0af29902",
+   "title": "ปี 2026 AI ก้าวกระโดด เสี่ยงหลุดการควบคุม และสหรัฐจีนแข่งขันเทคโนโลยี AI",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB4TXBxcTFwYVdfMkp4Zm9tQzhjTEJoZU1UNjBOS2wyaVlkdmlOMGFYU1BVZ1RoWFRVX0lxb3BELXN0dEZrUlJzOG9SdlNQeXk1N2lrRk9nY01yUnlsRGVpdEltbGZiTDctckdwOV9n?oc=5",
+   "source": "Head Topics",
+   "published": 1798682760000,
+   "category": "general",
+   "quiet": false,
+   "th": "ปี 2026 AI ก้าวกระโดด เสี่ยงหลุดการควบคุม และสหรัฐจีนแข่งขันเทคโนโลยี AI"
+  },
   {
    "id": "6bfa8627c3b7",
    "title": "2026 ปีชงวงการ AI: Agent แผลงฤทธิ์ ศึกเทคโนโลยีอเมริกา-จีนเดือด มรสุมข่าวฉาว Nvidia",

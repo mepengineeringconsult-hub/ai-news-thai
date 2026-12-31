@@ -1,10 +1,18 @@
 {
- "updated": 1798688059883,
- "failed": [
-  "Import AI"
- ],
- "waiting": 0,
+ "updated": 1798716583752,
+ "failed": [],
+ "waiting": 8,
  "items": [
+  {
+   "id": "bd101681a89b",
+   "title": "CEO Anthropic ชูความปลอดภัยเป็นเรื่องสำคัญสุดปี 2027 ชวนวงการ AI แข่งกัน",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNdFlqaTBnMGdkUUcyR0lGMzFCRnA2bWdmaVp1WG9xWGtTUGw2Z3d3c1BGN2ZWU000aGZla3JqdmJsOVNrUWVRNVRtR05lRXNBOEN5d1I1WnlTRkk0eGx0ZldaWVQ5UmJvQ3dHb01nZzJjeWdrVW5xam1DbV83WENlYURpR0hnZw?oc=5",
+   "source": "Siam Blockchain",
+   "published": 1798688712000,
+   "category": "people",
+   "quiet": false,
+   "th": "CEO Anthropic ชูความปลอดภัยเป็นเรื่องสำคัญสุดปี 2027 ชวนวงการ AI แข่งกัน"
+  },
   {
    "id": "2cb437d11bc9",
    "title": "พบมีคนใช้ ChatGPT 6.3 Astra กู้รหัสเครื่องที่ถูก BitLocker ล็อกจนเข้า Windows ไม่ได้ โดยไม่ต้องใช้ Recovery Key",

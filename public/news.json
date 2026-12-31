@@ -1,8 +1,100 @@
 {
- "updated": 1798716583752,
- "failed": [],
- "waiting": 8,
+ "updated": 1798743443929,
+ "failed": [
+  "Import AI"
+ ],
+ "waiting": 0,
  "items": [
+  {
+   "id": "6d27551caca9",
+   "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+   "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+   "source": "TechCrunch",
+   "published": 1798741800000,
+   "category": "general",
+   "quiet": false,
+   "th": "สุสาน AI: รายการโครงการและสตาร์ทอัพที่ล้มเหลว"
+  },
+  {
+   "id": "af63efbc7157",
+   "title": "ชุดคำสั่งปัญญาประดิษฐ์ Gemini ของ Google ถูกขโมยจากการโจมตีทางไซเบอร์",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9CeHZ3dWdMOWhQS0FNYmRxcnpiY0I1TlgxT3gzdVlpNGRhNjh3cXNkdHM0MWNPTTZoaTZ0MG5WMUVvbXVHY1NJdThiaGRvcnlQZ3plblRCa2Nld214dUZaLWFqd2M?oc=5",
+   "source": "NHKニュース",
+   "published": 1798728299000,
+   "category": "general",
+   "quiet": false,
+   "th": "ชุดคำสั่งปัญญาประดิษฐ์ Gemini ของ Google ถูกขโมยจากการโจมตีทางไซเบอร์"
+  },
+  {
+   "id": "f1ae40b8f953",
+   "title": "2026’s biggest power play",
+   "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+   "source": "The Verge",
+   "published": 1798718400000,
+   "category": "general",
+   "quiet": false,
+   "th": "เกมชิงอำนาจครั้งใหญ่ที่สุดในปี 2026"
+  },
+  {
+   "id": "84e44b4ecf48",
+   "title": "Google ยืนยันแฮกเกอร์บุกรุกระบบขโมยโค้ดโมเดล Gemini 4 Hydrogen และ Carbon",
+   "url": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxOOWxyelNtc3dmZEpiVzU2QlB3Q1JRa1NkZzJMMThva3lYXzE2aHh3OXJ0cmlFWUt5ako3VVctSDJBRWlOb0tKZTZOTUJGRU9hVk5IQzMtQ0RSem1FOGlnWmZjdDNTZy1FaUtOcFI4SUtqVEp6SUZsT2l3eDRyQVp0QjN3QVBURHZBWFI3V3ZQcVVsX3NMaDcyR2hDV0tvdm5Ldi1NRTNlWWJ0VS16NGh3VlgzRnBFSkFIekY4RXlTa3kzSDhRcTV3eDlXN2d4bGVCTUZsZ1FsRWd1c1czR1g4Q0JwRjR5MlBMNk9lUG9Ld0I3MU1RUVJQWXpuYmhDR044ODd2MktmTU9yNGZjVkktUnVXamwzbE0yNE5FdktvankxWk54WXhQYjExOXh0cm5lYnlHazF2SFh5VDl3ekdpeXd5UllhTElYOVBaZFhhVXdVYlU?oc=5",
+   "source": "TechOffside",
+   "published": 1798693228000,
+   "category": "general",
+   "quiet": false,
+   "th": "Google ยืนยันแฮกเกอร์บุกรุกระบบขโมยโค้ดโมเดล Gemini 4 Hydrogen และ Carbon"
+  },
+  {
+   "id": "ee650a3d7c63",
+   "title": "ChoiceBreak: Jailbreaking Decision Models into Writing Harmful Content",
+   "url": "https://arxiv.org/abs/2612.47668",
+   "source": "arXiv",
+   "published": 1798693200000,
+   "category": "test",
+   "quiet": true,
+   "th": "ChoiceBreak: โมเดลการตัดสินใจในการเจลเบรกเพื่อเขียนเนื้อหาที่เป็นอันตราย"
+  },
+  {
+   "id": "e7b41b047f35",
+   "title": "SinhalaSafe: A Human-Verified Benchmark of Language Model Safety in Formal and Romanized Sinhala",
+   "url": "https://arxiv.org/abs/2612.48917",
+   "source": "arXiv",
+   "published": 1798693200000,
+   "category": "test",
+   "quiet": true,
+   "th": "SinhalaSafe: เกณฑ์มาตรฐานที่ตรวจสอบโดยมนุษย์ด้านความปลอดภัยของโมเดลภาษาในภาษาทมิฬแบบทางการและแบบโรมัน"
+  },
+  {
+   "id": "6af5a4796dd2",
+   "title": "Contrastive Strategy Geometry,Soft-Prompt Conditioning, and Fail-Closed Routing for Multilingual Jailbreak Defense",
+   "url": "https://arxiv.org/abs/2612.48416",
+   "source": "arXiv",
+   "published": 1798693200000,
+   "category": "test",
+   "quiet": true,
+   "th": "เรขาคณิตเชิงกลยุทธ์เปรียบเทียบ การปรับสภาพด้วยพรอมต์แบบอ่อน และการกำหนดเส้นทางแบบ Fail-Closed เพื่อป้องกันการเจาะระบบหลายภาษา"
+  },
+  {
+   "id": "ca957db50456",
+   "title": "Red-Teaming Reasoning Monitors by Compressing Hidden Scratchpads",
+   "url": "https://arxiv.org/abs/2612.47859",
+   "source": "arXiv",
+   "published": 1798693200000,
+   "category": "test",
+   "quiet": true,
+   "th": "การตรวจสอบการให้เหตุผลของเรดทีมโดยการบีบอัดสแครชแพดที่ซ่อนอยู่"
+  },
+  {
+   "id": "f96ded348986",
+   "title": "MICAR-bench: Multi-scenario Intelligent Cockpit Agent Reasoning Benchmark",
+   "url": "https://arxiv.org/abs/2612.48363",
+   "source": "arXiv",
+   "published": 1798693200000,
+   "category": "test",
+   "quiet": true,
+   "th": "MICAR-bench: เกณฑ์มาตรฐานการให้เหตุผลของเอเจนต์ห้องควบคุมอัจฉริยะแบบหลายสถานการณ์"
+  },
   {
    "id": "bd101681a89b",
    "title": "CEO Anthropic ชูความปลอดภัยเป็นเรื่องสำคัญสุดปี 2027 ชวนวงการ AI แข่งกัน",
@@ -74,6 +166,16 @@
    "th": "หุ้นกลุ่มความปลอดภัยทางไซเบอร์พุ่งขึ้นก่อนเปิดตลาด หลังเกิดเหตุขโมยโค้ดโมเดล Gemini ของ Google"
   },
   {
+   "id": "f3942349e76a",
+   "title": "หุ้น Google ลด 1.6% หลัง Alphabet รายงานการโจรกรรม Gemini",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNcXhMelJnb1AzRTFQZW5hcFFUQk0yZUlNT05lMTR5MUJ5QUNxVFdYUGM0STQtUDJrbHBsdkxDRVNqZHlxYlpLOVdSbkR5YWZvYldIcVJLLWhaa2dDYnFGMnBBNFAwZ3ctWUx1dTA1Qi1sXzRIQWZtUDRrSDh6RkZLN3Zn?oc=5",
+   "source": "FinanceFeeds",
+   "published": 1798638013000,
+   "category": "general",
+   "quiet": false,
+   "th": "หุ้น Google ลด 1.6% หลัง Alphabet รายงานการโจรกรรม Gemini"
+  },
+  {
    "id": "d59403fd4f35",
    "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
    "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
@@ -82,6 +184,16 @@
    "category": "general",
    "quiet": false,
    "th": "Nvidia ให้ทุนสนับสนุนบริษัท AI จำนวนมาก แต่ตอนนี้อาจปล่อยให้บริษัทเหล่านั้นต้องลำบาก"
+  },
+  {
+   "id": "f8d256d25153",
+   "title": "มุมมองตลาด | 3 บททดสอบที่อาจชี้ชะตาการพุ่งขึ้นของ Anthropic ในปี 2027",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNM0hQZFhZbGZLNXpQZmtvTHczQWY2cFI5cHN6d3JMWGd5a24zX2V1a2x4aHhGYU1HV1JRYlFGQ3ZWalpTQmNSUkVHU3ZXWDU4NGN0VGU1ZVZ5YmxHRXlDaWxKcXEtRzVNNFVpOVVPak1FQ21fWldxbDJjV0p4S2t2REZyZFVfUFc0LUJsWDRIbHJEcjR5Z05Zam5ZQk5acGZ6YmpfRnQ5aW4wN0h2YVJBVg?oc=5",
+   "source": "Moomoo",
+   "published": 1798632199000,
+   "category": "test",
+   "quiet": false,
+   "th": "มุมมองตลาด | 3 บททดสอบที่อาจชี้ชะตาการพุ่งขึ้นของ Anthropic ในปี 2027"
   },
   {
    "id": "0663f045dc6f",

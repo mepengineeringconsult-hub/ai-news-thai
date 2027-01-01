@@ -1,9 +1,7 @@
 {
- "updated": 1798819125418,
- "failed": [
-  "Import AI"
- ],
- "waiting": 0,
+ "updated": 1798841128699,
+ "failed": [],
+ "waiting": 4,
  "items": [
   {
    "id": "739a2bee4202",
@@ -34,6 +32,16 @@
    "category": "general",
    "quiet": false,
    "th": "FBI สอบสวนแฮกเกอร์ขโมยโค้ด Gemini ของ Google"
+  },
+  {
+   "id": "856ff764d252",
+   "title": "River AI เปิดตัวโมเดล AI 2.66 ล้านล้านพารามิเตอร์ คาดสร้างด้วยทีมแค่ 4 คน",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1sTzVldTNoTks4cEJ3d0EwRUFVWTFnYWpldWZSVGI3OXptbXdoXy1UTGNuNndFZUtrTFVmT05NcUF3SXJ3NmVTQ2hEbjlKbTdiaE5lenhqWndZMWdKREhtYlJac0ctNDJUeFBsaVZ5TkJvSm12WklN?oc=5",
+   "source": "Siam Blockchain",
+   "published": 1798791376000,
+   "category": "model",
+   "quiet": false,
+   "th": "River AI เปิดตัวโมเดล AI 2.66 ล้านล้านพารามิเตอร์ คาดสร้างด้วยทีมแค่ 4 คน"
   },
   {
    "id": "3fbc07bc4488",
@@ -2024,46 +2032,6 @@
    "category": "general",
    "quiet": false,
    "th": "ขยายมาตรการป้องกันของเราในการวิจัย AI"
-  },
-  {
-   "id": "fe4cbae8cf99",
-   "title": "Mom sues Google, says Gemini urged teen daughter to run away",
-   "url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
-   "source": "Ars Technica",
-   "published": 1797631171000,
-   "category": "general",
-   "quiet": false,
-   "th": "แม่ฟ้อง Google อ้างว่า Gemini ชักชวนลูกสาววัยรุ่นให้หนีออกจากบ้าน"
-  },
-  {
-   "id": "fac4abea06e1",
-   "title": "Anthropic wants to solve biology. It needs scientists’ help.",
-   "url": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
-   "source": "Ars Technica",
-   "published": 1797613222000,
-   "category": "general",
-   "quiet": false,
-   "th": "Anthropic ต้องการไขปริศนาทางชีววิทยา บริษัทจึงต้องการความช่วยเหลือจากนักวิทยาศาสตร์"
-  },
-  {
-   "id": "079f19b76519",
-   "title": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
-   "url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
-   "source": "Ars Technica",
-   "published": 1797611625000,
-   "category": "general",
-   "quiet": false,
-   "th": "Gemini Helium วางจำหน่ายแล้ววันนี้ โดยมาแทนที่ Gemini 4 Hydrogen ที่วางจำหน่ายมาได้ 1 เดือน"
-  },
-  {
-   "id": "5deaeedc4f14",
-   "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
-   "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
-   "source": "Google AI",
-   "published": 1797609600000,
-   "category": "general",
-   "quiet": false,
-   "th": "บทสรุปประจำปี 2026 ของ Google: ความก้าวหน้าในการวิจัยสำหรับยุคของเอเจนต์"
   }
  ]
 }

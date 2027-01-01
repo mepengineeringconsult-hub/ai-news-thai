@@ -1,10 +1,80 @@
 {
- "updated": 1798762441113,
+ "updated": 1798788691549,
  "failed": [
   "Import AI"
  ],
  "waiting": 0,
  "items": [
+  {
+   "id": "3fbc07bc4488",
+   "title": "Does a Benchmark Auditor Beat Flagging Everything? Pricing Defects in Evaluation Environments by Expected Loss",
+   "url": "https://arxiv.org/abs/2612.49351",
+   "source": "arXiv",
+   "published": 1798779600000,
+   "category": "test",
+   "quiet": true,
+   "th": "ผู้ตรวจประเมินผลเทียบเคียงดีกว่าการตั้งค่าสถานะทุกอย่างหรือไม่? การกำหนดราคาข้อบกพร่องในสภาพแวดล้อมการประเมินตามความสูญเสียที่คาดการณ์ไว้"
+  },
+  {
+   "id": "53ac59d65768",
+   "title": "Can an Embodied Agent Act Now? AuthActBench: A Diagnostic Benchmark for Authorization-Aware Action under Visual Uncertainty",
+   "url": "https://arxiv.org/abs/2612.49213",
+   "source": "arXiv",
+   "published": 1798779600000,
+   "category": "test",
+   "quiet": true,
+   "th": "เอเจนต์ที่มีตัวตนสามารถดำเนินการได้ทันทีหรือไม่? AuthActBench: เกณฑ์มาตรฐานการวินิจฉัยสำหรับการดำเนินการที่คำนึงถึงการให้อนุญาตภายใต้ความไม่แน่นอนทางภาพ"
+  },
+  {
+   "id": "c578452145cd",
+   "title": "MissMAC-Bench: Building Solid Benchmark for Missing Modality Issue in Robust Multimodal Affective Computing",
+   "url": "https://arxiv.org/abs/2602.00811",
+   "source": "arXiv",
+   "published": 1798779600000,
+   "category": "test",
+   "quiet": true,
+   "th": "MissMAC-Bench: การสร้างเกณฑ์มาตรฐานที่มั่นคงสำหรับปัญหาการขาดหายไปของรูปแบบข้อมูลในการประมวลผลอารมณ์แบบมัลติโมดัลที่เสถียร"
+  },
+  {
+   "id": "2b9e0c9b98be",
+   "title": "TFRBench: A Reasoning Benchmark for Evaluating Forecasting Systems",
+   "url": "https://arxiv.org/abs/2604.05364",
+   "source": "arXiv",
+   "published": 1798779600000,
+   "category": "test",
+   "quiet": true,
+   "th": "TFRBench: เกณฑ์มาตรฐานการให้เหตุผลสำหรับการประเมินระบบการคาดการณ์"
+  },
+  {
+   "id": "d483ffc7283c",
+   "title": "LABSHIELD: A Multimodal Benchmark for Safety-Aware Reasoning and Planning in Chemical Laboratories",
+   "url": "https://arxiv.org/abs/2603.11987",
+   "source": "arXiv",
+   "published": 1798779600000,
+   "category": "test",
+   "quiet": true,
+   "th": "LABSHIELD: เกณฑ์มาตรฐานแบบหลายโหมดสำหรับการให้เหตุผลและการวางแผนที่คำนึงถึงความปลอดภัยในห้องปฏิบัติการเคมี"
+  },
+  {
+   "id": "298edb35841a",
+   "title": "Anthropic ยกความปลอดภัย AI เป็นภารกิจอันดับ 1 ปี 2027",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE52VTZ2MWwydEJRNkpjQWRQZlBJUWd2ZTNBQnowMGl2TUFEalFFWlNBSS1lMk5UeUUwbUxNd0lKQWRqVTI3Wm4tSVdNT1NCRS0weXQ3SQ?oc=5",
+   "source": "วารสารการเงินธนาคาร",
+   "published": 1798776420000,
+   "category": "general",
+   "quiet": false,
+   "th": "Anthropic ยกความปลอดภัย AI เป็นภารกิจอันดับ 1 ปี 2027"
+  },
+  {
+   "id": "65991e2ca4b2",
+   "title": "CES 2026 เอไอครองเวที หุ่นยนต์-แว่นอัจฉริยะเด่น ท่ามกลางข้อกังวลความปลอดภัย",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB2VktiR0xzY1dMVkQ1bGNUMVFYYTNoN2ZTNkFZWEt0X3FhOWV3VEp5Vm9oU1o0ZmhuMk5SR3ZHeHVQZDJfTTNROUlLcmVhV3NzUUF4NjRzcWd6dGN2RkE2eW9tTFZWeTVhUTdHUnZTN0cxTEhRaXBKMnZ3?oc=5",
+   "source": "spacebar.th",
+   "published": 1798754880000,
+   "category": "general",
+   "quiet": false,
+   "th": "CES 2026 เอไอครองเวที หุ่นยนต์-แว่นอัจฉริยะเด่น ท่ามกลางข้อกังวลความปลอดภัย"
+  },
   {
    "id": "a882606199e4",
    "title": "SpaceX Super Intelligence เปิดตัว Grok 5 รุ่นเบตา พร้อมส่วนลด API 50%",
@@ -454,6 +524,16 @@
    "category": "general",
    "quiet": false,
    "th": "Google ยืนยัน แฮกเกอร์ขโมยโค้ดโมเดล Gemini สองรุ่น"
+  },
+  {
+   "id": "ac9f429086ab",
+   "title": "มัสก์ ซักเคอร์เบิร์ก อัลต์แมน ขึ้นให้ปากคำสภาสหรัฐ ถกกฎคุมเอไอ",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE13YVlZOHVNUW1URFg3Y3luTU1QWHhvcGVPZEYyT1hWMnpGeUJ3YUVJbldCTzRWV1p2S3pvVzdtWm9JS0hMcVBZSXdoNHN4Wm1rdkUwR0x6V3poa0hSVG02RWY4WXJhcHVxeWtwY3BqakstVVZoMVV6WmdKRFliQkE?oc=5",
+   "source": "spacebar.th",
+   "published": 1798596240000,
+   "category": "people",
+   "quiet": false,
+   "th": "มัสก์ ซักเคอร์เบิร์ก อัลต์แมน ขึ้นให้ปากคำสภาสหรัฐ ถกกฎคุมเอไอ"
   },
   {
    "id": "94cef90110b9",

@@ -1,10 +1,40 @@
 {
- "updated": 1798743443929,
+ "updated": 1798762441113,
  "failed": [
   "Import AI"
  ],
  "waiting": 0,
  "items": [
+  {
+   "id": "a882606199e4",
+   "title": "SpaceX Super Intelligence เปิดตัว Grok 5 รุ่นเบตา พร้อมส่วนลด API 50%",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTmZuRk91MGZZSHpidFY4ekZHWGNLaDA2amFqRG9aM1I5ZlRYY2hZNGtJTjQ5ODZQSFhpbXpocjd2akhBcHp4Q1NqQTV5Um1DTjJfTFZMVFRDSWlTTFF3b01LZzQ0MjN0LVJHNW9kb0dKWXNiQnZjaEptWnR2a0V1d0VSX1BxQTJlUjBCWjNvZERqNWpk?oc=5",
+   "source": "Unite.AI",
+   "published": 1798752125000,
+   "category": "model",
+   "quiet": false,
+   "th": "SpaceX Super Intelligence เปิดตัว Grok 5 รุ่นเบตา พร้อมส่วนลด API 50%"
+  },
+  {
+   "id": "3e567ddae446",
+   "title": "AI is coming up with math that even experts find strange",
+   "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+   "source": "TechCrunch",
+   "published": 1798745278000,
+   "category": "general",
+   "quiet": false,
+   "th": "AI คิดค้นคณิตศาสตร์ที่แม้แต่ผู้เชี่ยวชาญยังเห็นว่าแปลก"
+  },
+  {
+   "id": "57dc87456da7",
+   "title": "River AI ระบุว่า ทีมสี่คนสร้าง River-1-Base ได้ในเวลาประมาณ 60 วัน",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQS1qZnJURFFvb29OeWUydlFDOTRrZk5WanQ4MVNRMW41OE9LV0J5Xy0wUW5EaUdJVmlET25ZU1NwZjFScUtTbkV2eU9nNDdndExfbGNOMlB6eWR2TXNaLXgyZkRUQU9temFWbmRIQURaRmNnY0VyWEk2cFZIcTdEWkpsSGgxNzFBbkFUbFEyaUJDTGR2VzNuQw?oc=5",
+   "source": "Unite.AI",
+   "published": 1798744684000,
+   "category": "general",
+   "quiet": false,
+   "th": "River AI ระบุว่า ทีมสี่คนสร้าง River-1-Base ได้ในเวลาประมาณ 60 วัน"
+  },
   {
    "id": "6d27551caca9",
    "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
@@ -94,6 +124,16 @@
    "category": "test",
    "quiet": true,
    "th": "MICAR-bench: เกณฑ์มาตรฐานการให้เหตุผลของเอเจนต์ห้องควบคุมอัจฉริยะแบบหลายสถานการณ์"
+  },
+  {
+   "id": "c8ad43117d20",
+   "title": "อีลอน มัสก์ โต้ข่าวสเปซเอ็กซ์ ใช้ Claude ฝึก AI Grok โดยไม่ได้รับอนุญาต ยันแค่เล็กน้อย",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9nY3htZkVZWHNqMEk0T18yZU53Y180aTRLN1F2dTl6NTRFb1N3aGtkWktvZmVuNGFVVmFFVjI3QlBXMjBXeU52dm8zWlBQelpyWDl6T2k3MzluclU?oc=5",
+   "source": "Thairath.co.th",
+   "published": 1798691562000,
+   "category": "people",
+   "quiet": false,
+   "th": "อีลอน มัสก์ โต้ข่าวสเปซเอ็กซ์ ใช้ Claude ฝึก AI Grok โดยไม่ได้รับอนุญาต ยันแค่เล็กน้อย"
   },
   {
    "id": "bd101681a89b",
@@ -444,6 +484,16 @@
    "category": "general",
    "quiet": false,
    "th": "Meta ได้เล่าเรื่องราวที่สดใสเกี่ยวกับ AI แต่ในที่ส่วนตัว หัวหน้าฝ่าย AI ของบริษัทกลับวาดภาพที่แตกต่างออกไป"
+  },
+  {
+   "id": "bd9980bea664",
+   "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+   "url": "https://huggingface.co/blog/agentic-resource-discovery",
+   "source": "Hugging Face",
+   "published": 1798588800000,
+   "category": "general",
+   "quiet": false,
+   "th": "Agentic Resource Discovery 1.0 และ Banyan: การเชื่อมต่อเอเจนต์กับข้อมูลเปิดของโลก"
   },
   {
    "id": "2db4cf3b9fa8",

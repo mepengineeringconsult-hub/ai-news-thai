@@ -1,10 +1,40 @@
 {
- "updated": 1798788691549,
+ "updated": 1798819125418,
  "failed": [
   "Import AI"
  ],
  "waiting": 0,
  "items": [
+  {
+   "id": "739a2bee4202",
+   "title": "Meet the new tech laws of 2027",
+   "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+   "source": "The Verge",
+   "published": 1798808400000,
+   "category": "general",
+   "quiet": false,
+   "th": "พบกับกฎหมายเทคโนโลยีฉบับใหม่ปี 2027"
+  },
+  {
+   "id": "edf7b9567d1f",
+   "title": "Physical AI’s big year came with warning signs of a possible slowdown",
+   "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+   "source": "Ars Technica",
+   "published": 1798804859000,
+   "category": "general",
+   "quiet": false,
+   "th": "ปีที่ยิ่งใหญ่ของ AI ทางกายภาพมาพร้อมสัญญาณเตือนถึงความเป็นไปได้ที่จะชะลอตัวลง"
+  },
+  {
+   "id": "167d71000908",
+   "title": "FBI สอบสวนแฮกเกอร์ขโมยโค้ด Gemini ของ Google",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9xMkpDa2ZZT0Y3QV9LN1A5NEpiVWJ3M1gwNWpXd0ZZRUdfWXY4XzhpSURsY0FxQXVONnpLQ3VzNGVaVTBTcG5IaTFfOEZ0V3NSZEVzcg?oc=5",
+   "source": "วารสารการเงินธนาคาร",
+   "published": 1798793220000,
+   "category": "general",
+   "quiet": false,
+   "th": "FBI สอบสวนแฮกเกอร์ขโมยโค้ด Gemini ของ Google"
+  },
   {
    "id": "3fbc07bc4488",
    "title": "Does a Benchmark Auditor Beat Flagging Everything? Pricing Defects in Evaluation Environments by Expected Loss",
@@ -234,6 +264,16 @@
    "category": "general",
    "quiet": false,
    "th": "ปี 2026 AI ก้าวกระโดด เสี่ยงหลุดการควบคุม และสหรัฐจีนแข่งขันเทคโนโลยี AI"
+  },
+  {
+   "id": "3210d14e71f6",
+   "title": "Elon Musk ระบุว่า Grok 5 beta เปิดให้ผู้ใช้จำนวนจำกัดทดลองใช้งานเพื่อให้ข้อเสนอแนะ",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVGFQRlo0cWR1blJ3STM2VUNMRDZobmpnZndvNGxsV2JiNEQxd0g4REp0MnU3RXZtX25WeldsMVhIdEFualRVbGEyWktnX01zMzVfTjNHMm5VMkZZNlV5Wk83OTlLQ214cVdyTGxyWmVCZGp0ZkhXUExDRUV4OFhmTjFsUQ?oc=5",
+   "source": "Traders Union",
+   "published": 1798679770000,
+   "category": "people",
+   "quiet": false,
+   "th": "Elon Musk ระบุว่า Grok 5 beta เปิดให้ผู้ใช้จำนวนจำกัดทดลองใช้งานเพื่อให้ข้อเสนอแนะ"
   },
   {
    "id": "6bfa8627c3b7",

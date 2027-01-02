@@ -1,10 +1,30 @@
 {
- "updated": 1798857469383,
+ "updated": 1798884541514,
  "failed": [
-  "Import AI"
+  "Anthropic"
  ],
  "waiting": 0,
  "items": [
+  {
+   "id": "9841dbdaeb5f",
+   "title": "ปักหมุด 7 หนังน่าดูเข้าฉายเดือนมกราคม 2027",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1lM1QwNlA4UGIzT2tOZkJzZlpHSVZvTWR0NDM2UjF4NG5KYm9TNXlKYlpYZ2Q0d2dnMWRQeDhSTVQwZjNtcjNzSlFiX08zRE9CZUQyNktCRldISEV5SWdyRi1n?oc=5",
+   "source": "TrueID",
+   "published": 1798864875000,
+   "category": "general",
+   "quiet": false,
+   "th": "ปักหมุด 7 หนังน่าดูเข้าฉายเดือนมกราคม 2027"
+  },
+  {
+   "id": "556db6d135b9",
+   "title": "SpaceX เปิดตัว Grok 5 เขย่าตลาด AI โลก ท้าชน ChatGPT-Gemini",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5sT3hLbXNGWndBbExPRi0yVGJRUjROdEZaWS1INVpjVVFNX0FkSVdvNzQ2YVV3U2kwaURLbmRSWXpzek14dmdqVjc5cFE5RVVYZ0pEWVBpbkhCWnpKQ3c?oc=5",
+   "source": "thansettakij",
+   "published": 1798858740000,
+   "category": "model",
+   "quiet": false,
+   "th": "SpaceX เปิดตัว Grok 5 เขย่าตลาด AI โลก ท้าชน ChatGPT-Gemini"
+  },
   {
    "id": "cbd573460e3c",
    "title": "ชิปในประเทศได้รับความนิยมมากขึ้น Huawei ตั้งเป้ารายได้ US$150 พันล้าน",
@@ -14,6 +34,36 @@
    "category": "general",
    "quiet": false,
    "th": "ชิปในประเทศได้รับความนิยมมากขึ้น Huawei ตั้งเป้ารายได้ US$150 พันล้าน"
+  },
+  {
+   "id": "aba8690e5479",
+   "title": "Noah Labs นำเอเจนต์เขียนโค้ด AI แบบออฟไลน์มาใช้ในการปรับปรุงซอฟต์แวร์รุ่นเก่าให้ทันสมัย",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1PSU5kM2VDZnk1dlZ4ZkkxdHZsVHpyZzJNV0hmSWNiczVkd1Y3bUJJVEJhU2ppTThkeFFIeF9mZVlMU195bVMwUFFQVnFPOTE2TnJjdl9jRjFoLTMwb2txN2ZUMkc0dURucHBj?oc=5",
+   "source": "Unite.AI",
+   "published": 1798848600000,
+   "category": "general",
+   "quiet": false,
+   "th": "Noah Labs นำเอเจนต์เขียนโค้ด AI แบบออฟไลน์มาใช้ในการปรับปรุงซอฟต์แวร์รุ่นเก่าให้ทันสมัย"
+  },
+  {
+   "id": "f90670e5474f",
+   "title": "“OpenAI” เผย “Skydive” ก้าวสู่ยุคใหม่! คอมพิวเตอร์ทำงานได้ทันความคิดมนุษย์",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1TUFgxYUl4eXltWWtYNFdpTTZOWnNGMUZWVGVSem5YOVlGYlppNjhJQUNaYTBGNlFlUkJoRTgzM19zdVFJeV90aV82VnduQmc1SXQ0?oc=5",
+   "source": "เดลินิวส์",
+   "published": 1798845519000,
+   "category": "general",
+   "quiet": false,
+   "th": "“OpenAI” เผย “Skydive” ก้าวสู่ยุคใหม่! คอมพิวเตอร์ทำงานได้ทันความคิดมนุษย์"
+  },
+  {
+   "id": "3acec368fdd4",
+   "title": "5 เรื่องที่คนมีคริปโตควรเช็กหลัง ChatGPT บน Mac ถูกพบว่าส่งโค้ดในเครื่องออกไป",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5saC1ZVFYzdkpweXdlS21QTnRZSzV1VjNfQ3ZUVjE3UGgzeElfNkN2N0xUb1NtZ1M4cnVsX1FFcWIwWF9RLU9VemljYWFKbTdFMnVwMEt3SjZ0bmplUUtQcW5KQ200Z1J1a2dCWFF3?oc=5",
+   "source": "Head Topics",
+   "published": 1798837740000,
+   "category": "general",
+   "quiet": false,
+   "th": "5 เรื่องที่คนมีคริปโตควรเช็กหลัง ChatGPT บน Mac ถูกพบว่าส่งโค้ดในเครื่องออกไป"
   },
   {
    "id": "866a936d2cbc",
@@ -166,6 +216,16 @@
    "th": "Anthropic ยกความปลอดภัย AI เป็นภารกิจอันดับ 1 ปี 2027"
   },
   {
+   "id": "541db271b229",
+   "title": "AI อาจจะไม่หยุดแค่การ Disrupt นางเอก JAV",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ncktQTWpid3l0Yno1c18xSlBDcHVWM2hKeGZybkVxMjZ1d1Z0N0k2NmhzeFZQblNlRHZGX053LV8waTJxVXBaZnNMRjBpRHRRMzlSLTBpVko2Zw?oc=5",
+   "source": "bangkokbiznews",
+   "published": 1798769100000,
+   "category": "general",
+   "quiet": false,
+   "th": "AI อาจจะไม่หยุดแค่การ Disrupt นางเอก JAV"
+  },
+  {
    "id": "65991e2ca4b2",
    "title": "CES 2026 เอไอครองเวที หุ่นยนต์-แว่นอัจฉริยะเด่น ท่ามกลางข้อกังวลความปลอดภัย",
    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB2VktiR0xzY1dMVkQ1bGNUMVFYYTNoN2ZTNkFZWEt0X3FhOWV3VEp5Vm9oU1o0ZmhuMk5SR3ZHeHVQZDJfTTNROUlLcmVhV3NzUUF4NjRzcWd6dGN2RkE2eW9tTFZWeTVhUTdHUnZTN0cxTEhRaXBKMnZ3?oc=5",
@@ -214,6 +274,16 @@
    "category": "general",
    "quiet": false,
    "th": "สุสาน AI: รายการโครงการและสตาร์ทอัพที่ล้มเหลว"
+  },
+  {
+   "id": "60e29d03d6eb",
+   "title": "ออปชัน SpaceX ใกล้แตะระดับถูกที่สุดเท่าที่เคยมีมา ข้อพิพาทเรื่อง Claude ไม่ได้จุดชนวนให้เกิดความตื่นตระหนก: กระแสพูดคุยเรื่องออปชัน",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUFVCR25KUXhlWUhiVjFFX1pwWjFrRzU5X19TQS1YUERBQ1F1Q09kaW9mV1pRMnF2MTg2d21Wc2JScnZMeFFvTzNmWmMwTUhBLW5ScVRmM0NOM1RvaWZxNnJ1T3Z0aVpSbW8xcXVTM3JIdGMxOE1EWDg3aDd1OFY4OF9QVlIwMGVXdkh5WHVlYzhDYXRENG9aZURiMmhnRDRVRHI1dF9DdjVfMTd6VTBfZk1EdUd0OTRX?oc=5",
+   "source": "Moomoo",
+   "published": 1798731734000,
+   "category": "general",
+   "quiet": false,
+   "th": "ออปชัน SpaceX ใกล้แตะระดับถูกที่สุดเท่าที่เคยมีมา ข้อพิพาทเรื่อง Claude ไม่ได้จุดชนวนให้เกิดความตื่นตระหนก: กระแสพูดคุยเรื่องออปชัน"
   },
   {
    "id": "af63efbc7157",
@@ -2084,16 +2154,6 @@
    "category": "general",
    "quiet": false,
    "th": "Hebbia ได้คำตอบที่ถูกต้องโดยใช้ขั้นตอนน้อยลง 40% ด้วย GPT-6.3"
-  },
-  {
-   "id": "089a356a1bd7",
-   "title": "Five Basic Questions About Reward Hacking on METR Tasks",
-   "url": "https://metr.org/notes/2026-12-19-five-basic-questions-about-reward-hacking/",
-   "source": "METR",
-   "published": 1797667200000,
-   "category": "test",
-   "quiet": false,
-   "th": "5 คำถามพื้นฐานเกี่ยวกับการแฮ็กรางวัลในงาน METR"
   }
  ]
 }

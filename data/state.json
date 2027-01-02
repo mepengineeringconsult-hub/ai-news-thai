@@ -1,47 +1,5 @@
 {
  "initialized": true,
- "pending": [
-  {
-   "id": "84992e71ae9f",
-   "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
-   "source": "The Verge",
-   "published": 1798822607000,
-   "category": "general",
-   "quiet": false,
-   "tries": 0
-  },
-  {
-   "id": "c57307897f7c",
-   "title": "หน่วยงานสหรัฐฯ เตือนจุดอ่อนใน ECC, DSA และ Diffie-Hellman เร่งองค์กรย้ายไปใช้ Post-Quantum Cryptography",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOM19BaGFCWkl6TTc2dm45Tk5pN3ZEWWpLRWhqbmdWNm0tYTFJZHZzZzBvN0NCMjVUVFpDcWl3bmNhT25iV1RPeUM2YWo2OC1aRDBKem05SWtpdXRQbVUwTjgyV1ZURzBDZUZES1kyblZFSVZ0WUdtbGZrSktqS3B0NXlRQmlKTzFlMnFPRjJPUi1MUVJOUmc?oc=5",
-   "source": "TechTalkThai",
-   "published": 1798675113000,
-   "category": "general",
-   "quiet": false
-  },
-  {
-   "id": "866a936d2cbc",
-   "title": "Plaud says a hacker may have accessed your private recordings and conversations",
-   "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
-   "source": "The Verge",
-   "published": 1798837711000,
-   "category": "general",
-   "quiet": false,
-   "tries": 0
-  },
-  {
-   "id": "e6b9c48d9144",
-   "title": "How to regain control of your feed if you’re sticking with social media",
-   "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
-   "source": "TechCrunch",
-   "published": 1798826400000,
-   "category": "general",
-   "quiet": false,
-   "tries": 0
-  }
- ],
- "notified": {
-  "grok 5": 1798848841113
- }
+ "pending": [],
+ "notified": {}
 }

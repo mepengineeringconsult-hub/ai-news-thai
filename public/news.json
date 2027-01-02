@@ -1,8 +1,60 @@
 {
- "updated": 1798841128699,
- "failed": [],
- "waiting": 4,
+ "updated": 1798857469383,
+ "failed": [
+  "Import AI"
+ ],
+ "waiting": 0,
  "items": [
+  {
+   "id": "cbd573460e3c",
+   "title": "ชิปในประเทศได้รับความนิยมมากขึ้น Huawei ตั้งเป้ารายได้ US$150 พันล้าน",
+   "url": "https://news.google.com/rss/articles/CBMi5wVBVV95cUxPMGdla0lQWFJNUTVDVDBlTjdFMlNXSnpra1JGd0NuaXFHdEx3bVNCWjI1S0Vqd3dHdmdiM0lfTVF4ejFEaHBqRVRmUENjV2xoSEo5bFBoM3h2V1FrR0ppa1BJb1g5MXk5NzMxU3hla2k4T25leDhGVHI5WTVLQTNmMUlEaFBzaW5aVkp6cUxQOE9EUmM4QzRkVmRqS2tHN3ZrZDg1Y3NRblNQTk5hX1o2UEtmVElnbnV5Ymo3MDlVakFSZzl2aXZrN1hBVUI1cjJLN3BybVBfZHJDVnFsX2NjaWdxbmplc3dlY1g1aFNhZ2RrZGNTSDZEd0h6TDVHUXpEQ1d3R3dyWlFTSDY2ZnlEbklZelBqMXAyaUxCdDFFSXpwQ25NeTk2VTdKeDNJSDlka0dEdmZROUoyYkJxZUNraHVHbXh2SXhHajJWUkt6V05ONkZHODNIYmFIb3JCYUJlTjU3ZlcwZVFFQy10UmFCMDFyVzVldDd5OU1sWVBKTldOOFo0dUNYc3o5RFBvb2hER1RFcDZNU1FPZDBjNkhTcmNOMGxXUVVGZUNtUFRXQllsY1ltakJHbkJvMG45UFZoQnFyc0tOcXVPNkNMbVF1RGJNaUNGbWhYZExXSnpoSzdSMGdveU1ZSFJRVUFBNXFMYjczNXQtc1V2dG95dGJSYk80cld0d2M5TzlaaVd1c2dmMkxYcUJfTWF4M182QjhfdkxNdnA4Y3paTFlSRlNBcjdGVlNUZ2VIVGtGRXJtRFBJMGdJbVo5YjhjekZxUHpCVmxqczk3OTE2YlZMdGh4Q3dCVTBXMXJ3QmRnVzkxQ3V6OFNsNm1mVDNnVU91eEkyLWVYX0hDMC12RV9Tdkl0MW9EeG9oX21wZXBCMVBOMDFQT3ZGZm1COUxNSVRYY1FJQS1DZVBTeUVVeDhHdmRzUGJ2dXdYVjdDbDc4TDFBRmhjMU1iOFZWekRfMHFIaFM4cjlZd2o0NA?oc=5",
+   "source": "IDNFinancials",
+   "published": 1798855200000,
+   "category": "general",
+   "quiet": false,
+   "th": "ชิปในประเทศได้รับความนิยมมากขึ้น Huawei ตั้งเป้ารายได้ US$150 พันล้าน"
+  },
+  {
+   "id": "866a936d2cbc",
+   "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+   "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+   "source": "The Verge",
+   "published": 1798837711000,
+   "category": "general",
+   "quiet": false,
+   "th": "Plaud แจ้งว่าอาจมีแฮ็กเกอร์เข้าถึงไฟล์บันทึกและการสนทนาส่วนตัวของคุณ"
+  },
+  {
+   "id": "acd8a41b890c",
+   "title": "Arcee AI เปิดให้ปรับแต่งโมเดลพื้นฐาน Neo สองรุ่นได้แล้ว",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdldXWmJ5TE9TWDZYejRMRFhvSWRQcXpXWnllY3drSk1EaXZrNi1oV3BhQ3ZSbi1uVXpjQ3g5WGFQejZKOGRuLXJ4Q3UyVHo2dlVuckVPNk9SaHhfNFRxUzRfeXVHQTJVWUdSLUtyMnhiYllMbGJGSGl0OVRsZVViWklocnJpeTNXakdFT0Jn?oc=5",
+   "source": "Unite.AI",
+   "published": 1798837264000,
+   "category": "general",
+   "quiet": false,
+   "th": "Arcee AI เปิดให้ปรับแต่งโมเดลพื้นฐาน Neo สองรุ่นได้แล้ว"
+  },
+  {
+   "id": "e6b9c48d9144",
+   "title": "How to regain control of your feed if you’re sticking with social media",
+   "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+   "source": "TechCrunch",
+   "published": 1798826400000,
+   "category": "general",
+   "quiet": false,
+   "th": "วิธีควบคุมฟีดของคุณกลับมาอีกครั้ง หากคุณยังคงใช้โซเชียลมีเดียต่อไป"
+  },
+  {
+   "id": "84992e71ae9f",
+   "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+   "source": "The Verge",
+   "published": 1798822607000,
+   "category": "general",
+   "quiet": false,
+   "th": "Anthropic กล่าวว่าบริษัทได้ส่งข้อมูลการแชทและตำแหน่งที่ตั้งไปยังบุคคลที่สาม ‘โดยไม่ได้ตั้งใจ’"
+  },
   {
    "id": "739a2bee4202",
    "title": "Meet the new tech laws of 2027",
@@ -42,6 +94,16 @@
    "category": "model",
    "quiet": false,
    "th": "River AI เปิดตัวโมเดล AI 2.66 ล้านล้านพารามิเตอร์ คาดสร้างด้วยทีมแค่ 4 คน"
+  },
+  {
+   "id": "05eef7dc50c3",
+   "title": "Microsoft นำ MAI Cyber 2 Flash มาให้บริการใน MDASH สามภูมิภาค",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPWG5Dd2lyanh3eW4xTXJKSGVlTnNOYTI4Q0hhX0JXbVR2TzBLTWVlQTRvbUdXSEpoRFFXaFFiMmJFSUdDYklUUXBwLVoxWE50VGhvZ29wckdCRDNmR3NCQ2lpclE3c2l1NmJCMWhPT3E5YkxDbzR4YVdIaEQ2aFBEV3ZHYURqNXpkSkE?oc=5",
+   "source": "Unite.AI",
+   "published": 1798779842000,
+   "category": "general",
+   "quiet": false,
+   "th": "Microsoft นำ MAI Cyber 2 Flash มาให้บริการใน MDASH สามภูมิภาค"
   },
   {
    "id": "3fbc07bc4488",
@@ -282,6 +344,16 @@
    "category": "people",
    "quiet": false,
    "th": "Elon Musk ระบุว่า Grok 5 beta เปิดให้ผู้ใช้จำนวนจำกัดทดลองใช้งานเพื่อให้ข้อเสนอแนะ"
+  },
+  {
+   "id": "c57307897f7c",
+   "title": "หน่วยงานสหรัฐฯ เตือนจุดอ่อนใน ECC, DSA และ Diffie-Hellman เร่งองค์กรย้ายไปใช้ Post-Quantum Cryptography",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOM19BaGFCWkl6TTc2dm45Tk5pN3ZEWWpLRWhqbmdWNm0tYTFJZHZzZzBvN0NCMjVUVFpDcWl3bmNhT25iV1RPeUM2YWo2OC1aRDBKem05SWtpdXRQbVUwTjgyV1ZURzBDZUZES1kyblZFSVZ0WUdtbGZrSktqS3B0NXlRQmlKTzFlMnFPRjJPUi1MUVJOUmc?oc=5",
+   "source": "TechTalkThai",
+   "published": 1798675113000,
+   "category": "general",
+   "quiet": false,
+   "th": "หน่วยงานสหรัฐฯ เตือนจุดอ่อนใน ECC, DSA และ Diffie-Hellman เร่งองค์กรย้ายไปใช้ Post-Quantum Cryptography"
   },
   {
    "id": "6bfa8627c3b7",
@@ -2022,16 +2094,6 @@
    "category": "test",
    "quiet": false,
    "th": "5 คำถามพื้นฐานเกี่ยวกับการแฮ็กรางวัลในงาน METR"
-  },
-  {
-   "id": "804d6958c587",
-   "title": "Expanding our safeguards on AI research",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRdXF0N3dOZHpkY3RzWUJxaUVTdVlTVXZXMTQ2Smt4UlVaZ0VkeXQ3LVZZeFVVTHZRRXk4OGNKM2xKSDk1MUxEQ1hCU1ZWVkZHR1ZkcUo0ZW55QWUyU0VfbUN1OXdVT09MXzVXUi1NREc?oc=5",
-   "source": "Anthropic",
-   "published": 1797644719000,
-   "category": "general",
-   "quiet": false,
-   "th": "ขยายมาตรการป้องกันของเราในการวิจัย AI"
   }
  ]
 }
